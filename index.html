@@ -2,12 +2,12 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
 <title>Ring Tournament : le guide du jeu</title>
-<meta name="description" content="Course armée en 3D sur PC : comment on roule, comment on se bat, les neuf engins et les vingt attaques de Ring Tournament.">
+<meta name="description" content="Course armée en 3D sur PC : comment on roule, comment on se bat, les neuf engins et les vingt-six attaques de Ring Tournament.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ring Tournament : le guide du jeu">
-<meta property="og:description" content="Conduite, combat, neuf engins et vingt attaques, avec des extraits en jeu.">
+<meta property="og:description" content="Conduite, combat, neuf engins et vingt-six attaques, avec des extraits en jeu.">
 <meta property="og:url" content="https://harrysonf0rd.github.io/turbo-gp-guide/">
 <meta property="og:image" content="https://harrysonf0rd.github.io/turbo-gp-guide/photos/volt_rapace_avant.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +17,7 @@
 :root{--fond:#090b18;--panneau:#11142a;--trait:#2b3160;--texte:#dfe3f5;--doux:#9aa2c8;--feu:#ff6a2b;--rouge:#ff3d38;--bleu:#5b8dff;--violet:#9a6bff;
 --titre:"Saira Condensed","Barlow Condensed","Roboto Condensed","Arial Narrow","Segoe UI",sans-serif;--corps:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:64px;color-scheme:dark;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 var(--corps)}
 img,video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#0d1022}
 a{color:var(--bleu)}
@@ -32,7 +32,7 @@ h3 span{color:var(--doux);font-weight:500;font-size:.72em;margin-left:.3em}
 nav{position:sticky;top:0;z-index:5;background:#090b18f2;border-bottom:1px solid var(--trait)}
 nav div{max-width:1240px;margin:0 auto;padding:0 24px;display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
 nav a{padding:14px 0;color:var(--texte);text-decoration:none;font-family:var(--titre);font-style:italic;font-weight:600;font-size:1.1rem;white-space:nowrap}
-nav a:hover{color:var(--feu)}
+nav a:hover,nav a[aria-current]{color:var(--feu)}
 header{position:relative;min-height:min(92vh,860px);display:grid;align-items:end;overflow:hidden}
 header video{position:absolute;inset:0;height:100%}
 header::after{content:"";position:absolute;inset:0;background:linear-gradient(#090b1833 30%,#090b18e6 82%,var(--fond))}
@@ -82,8 +82,18 @@ dt{font-family:var(--titre);font-style:italic;font-weight:700;color:var(--texte)
 th,td{text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid var(--trait);font-weight:400}
 thead th{font:italic 700 1.15rem var(--titre);color:var(--feu)}tbody th{color:var(--doux)}
 footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px solid var(--trait);color:var(--doux)}
-@media(max-width:820px){main>section{padding:64px 18px 0}.recit,.region,.region:nth-of-type(even){grid-template-columns:1fr;gap:18px}.region:nth-of-type(even) .media{order:0}
-.cycle{grid-template-columns:1fr}.engin .grande,.engin .texte{grid-column:1/-1}.engin .texte{padding:20px}.engin .bande{grid-template-columns:1fr 1fr}.engin .bande video{grid-column:1/-1;order:-1}header{min-height:78vh}}
+.film{margin-top:24px}.film video{background:#000;object-fit:contain}
+@media(min-width:1800px){body{font-size:19px}main>section,nav div,header>div,footer{max-width:1480px}}
+@media(max-width:820px){main>section{padding:56px 18px 0}#course{padding-top:32px}
+nav div{padding:0 18px;gap:22px;-webkit-mask:linear-gradient(90deg,#000 86%,#0000);mask:linear-gradient(90deg,#000 86%,#0000)}nav div::after{content:"";flex:0 0 40px}
+.film{margin-inline:-18px}
+.grille{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding:0 18px 10px;scroll-padding-inline:18px;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--trait) transparent}
+.grille>*{flex:0 0 min(82%,340px);scroll-snap-align:start}.grille>:only-child{flex-basis:100%}
+.style{margin-top:40px}.engin{margin-top:52px}.region{margin-top:44px}
+table{min-width:0;font-size:.95rem}th,td{padding-right:12px}
+footer{margin-top:64px;padding:24px 18px calc(40px + env(safe-area-inset-bottom))}.recit,.region,.region:nth-of-type(even){grid-template-columns:1fr;gap:18px}.region:nth-of-type(even) .media{order:0}
+.cycle{grid-template-columns:1fr}.engin .grande,.engin .texte{grid-column:1/-1}.engin .texte{padding:20px}.engin .bande{grid-template-columns:1fr 1fr}.engin .bande video{grid-column:1/-1;order:-1}header{min-height:78vh;min-height:78svh}}
+@media(max-height:500px) and (orientation:landscape){header{min-height:100vh;min-height:100svh}h1{font-size:4.5rem}header>div{padding-bottom:28px}nav{position:static}html{scroll-padding-top:0}main>section,nav div,header>div,footer{padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}.grille,.film{margin-inline:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -93,8 +103,13 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <p>De la course à pleine vitesse, avec une arme à l'avant et une à l'arrière.</p>
 <small>Course armée sur PC, en cours de développement. Toutes les images sont tirées du jeu.</small>
 </div></header>
-<nav aria-label="Sommaire"><div><a href="#jouer">En course</a><a href="#campagne">La campagne</a><a href="#regions">Les régions</a><a href="#engins">Les engins</a><a href="#attaques">Les attaques</a><a href="#reglages">Écran et réglages</a><a href="#commandes">Les commandes</a></div></nav>
+<nav aria-label="Sommaire"><div><a href="#course">Le film</a><a href="#jouer">En course</a><a href="#campagne">La campagne</a><a href="#regions">Les régions</a><a href="#engins">Les engins</a><a href="#attaques">Les attaques</a><a href="#reglages">Écran et réglages</a><a href="#commandes">Les commandes</a></div></nav>
 <main>
+<section id="course"><h2>Une course entière</h2>
+<p>Boréale à l'aube polaire, en Fougeral Rapace. Quatre minutes sans coupure : départ en dernière place, la banquise, la cité sous son dôme, puis le retour dans le froid à la chasse au premier.</p>
+<div class="film"><video controls playsinline preload="none" width="1280" height="720" poster="videos/course.jpg" aria-label="Une course complète à Boréale">
+<source src="videos/course_mobile.mp4" type="video/mp4" media="(max-width: 820px)"><source src="videos/course.mp4" type="video/mp4"></video></div>
+</section>
 <section id="jouer"><h2>En course</h2>
 <p>Jusqu'à 24 engins sur la piste. Le premier sur la ligne gagne, mais il faut y arriver entier.</p>
 <div class="regles">
@@ -103,7 +118,7 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <div><h3>Encaisser</h3><p>Le bouclier prend les coups en premier. Restez quelques secondes sans être touché et il se recharge. Sans lui, la carrosserie part en morceaux, les pneus crèvent et le moteur faiblit.</p></div>
 <div><h3>Repartir</h3><p>Un engin détruit réapparaît sur la piste au bout de quelques secondes. Vous perdez des places, pas la course.</p></div>
 <div><h3>S'arrêter au stand</h3><p>Le plein d'abord, la réparation ensuite. À vous de choisir le bon tour. Dans la voie des stands et juste après, plus personne ne peut tirer.</p></div>
-<div><h3>Gérer son énergie</h3><p>À sec, l'engin n'a plus que 30 % de sa puissance. Les montées vident le réservoir. En descente, lever le pied en récupère un peu.</p></div>
+<div><h3>Gérer son énergie</h3><p>À sec, l'engin n'a plus que 30 % de sa puissance. Les montées vident le réservoir. En descente, lever le pied en récupère un peu.</p></div>
 </div>
 <h3 class="titre">Un piège par circuit</h3>
 <p>Les adversaires connaissent ces pièges, et certains s'y font prendre.</p>
@@ -166,55 +181,55 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <figure><img loading="lazy" width="640" height="800" src="photos/portrait_nelo.jpg" alt="Portrait dessiné : Nelo Baras"><figcaption><b>Nelo Baras</b>Korva. Il livre, et il veut que ça se voie.</figcaption></figure>
 <figure><img loading="lazy" width="640" height="800" src="photos/portrait_iris.jpg" alt="Portrait dessiné : Iris Calvane"><figcaption><b>Iris Calvane</b>Helix. Elle surveille la forêt.</figcaption></figure></div>
 </section>
-<section id="regions"><h2>Sept régions, sept façons de rouler</h2><p>Le sol change votre adhérence, donc vos freinages et vos trajectoires. La référence, 100 %, est la route de la métropole.</p>
+<section id="regions"><h2>Sept régions, sept façons de rouler</h2><p>Le sol change votre adhérence, donc vos freinages et vos trajectoires. La référence, 100 %, est la route de la métropole.</p>
 <article class="region" id="ville">
 <div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_ville.jpg" aria-label="Extrait en jeu : La métropole"><source src="videos/region_ville.mp4" type="video/mp4"></video></div>
 <div class="texte"><p class="devise">Ça accroche, on fonce</p><h3>La métropole <span>Nova-Centrale</span></h3>
 <p>Longues lignes droites entre les tours, tunnel à néons qui plonge sous les rues, pont au-dessus de la baie. Le meilleur terrain pour la vitesse de pointe.</p>
 <p class="conseil"><b>Conseil</b> Peu de virages lents : gardez vos charges pour les bouts droits, la cible y reste dans l'axe.</p>
-<p class="tenue">Adhérence <b>100 %</b><i style="--v:100%"></i></p></div>
+<p class="tenue">Adhérence <b>100 %</b><i style="--v:100%"></i></p></div>
 </article>
 <article class="region" id="desert">
 <div class="media"><img loading="lazy" width="1920" height="1080" src="photos/region_desert_1.jpg" alt="La ligne de départ, dans la tempête"><img loading="lazy" width="1920" height="1080" src="photos/region_desert_2.jpg" alt="Héliade, sous le dôme"></div>
 <div class="texte"><p class="devise">Ça patine</p><h3>Le désert <span>Héliade</span></h3>
 <p>Le sable freine tout seul et les roues patinent à l'accélération. Hors dôme, la tempête réduit la vue. Dedans, des avenues bordées d'immeubles, où deux circuits se courent entièrement en ville.</p>
 <p class="conseil"><b>Conseil</b> Remettez les gaz en douceur en sortie de virage, et profitez de la ville pour doubler.</p>
-<p class="tenue">Adhérence <b>80 %</b><i style="--v:80%"></i></p></div>
+<p class="tenue">Adhérence <b>80 %</b><i style="--v:80%"></i></p></div>
 </article>
 <article class="region" id="glace">
 <div class="media"><img loading="lazy" width="1920" height="1080" src="photos/region_glace_1.jpg" alt="La ligne de départ, à l&#x27;aube polaire"><img loading="lazy" width="1920" height="1080" src="photos/region_glace_2.jpg" alt="Boréale, sous les plaques noires"></div>
 <div class="texte"><p class="devise">Ça glisse longtemps</p><h3>La glace <span>Boréale</span></h3>
 <p>La route la plus glissante du jeu : verglas, neige tassée, et un blizzard qui cache les virages.</p>
 <p class="conseil"><b>Conseil</b> Freinez bien plus tôt que d'habitude. Une nappe d'huile ou un mur de vapeur y font des ravages.</p>
-<p class="tenue">Adhérence <b>56 %</b><i style="--v:56%"></i></p></div>
+<p class="tenue">Adhérence <b>56 %</b><i style="--v:56%"></i></p></div>
 </article>
 <article class="region" id="mer">
 <div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_mer.jpg" aria-label="Extrait en jeu : La mer"><source src="videos/region_mer.mp4" type="video/mp4"></video></div>
 <div class="texte"><p class="devise">Ça tient, ça descend</p><h3>La mer <span>Pélagie</span></h3>
 <p>Un tunnel de verre plonge au milieu des poissons, puis traverse une ville sous-marine de part en part.</p>
 <p class="conseil"><b>Conseil</b> Dans le tunnel, personne ne peut s'écarter : c'est l'endroit pour une salve, ou pour lâcher une mine.</p>
-<p class="tenue">Adhérence <b>84 %</b><i style="--v:84%"></i></p></div>
+<p class="tenue">Adhérence <b>84 %</b><i style="--v:84%"></i></p></div>
 </article>
 <article class="region" id="montagne">
 <div class="media"><img loading="lazy" width="1920" height="1080" src="photos/region_montagne_1.jpg" alt="La montée vers le dôme des cimes"><img loading="lazy" width="1920" height="1080" src="photos/region_montagne_2.jpg" alt="Une galerie contre les avalanches"></div>
 <div class="texte"><p class="devise">Ça grimpe, ça saute</p><h3>La montagne <span>Haute-Cime</span></h3>
 <p>Des lacets, des galeries, de la neige tassée. La montée vide le réservoir, la descente en rend une partie si vous levez le pied.</p>
 <p class="conseil"><b>Conseil</b> Faites glisser l'arrière dans les épingles, et gardez de l'énergie pour le haut.</p>
-<p class="tenue">Adhérence <b>72 %</b><i style="--v:72%"></i></p></div>
+<p class="tenue">Adhérence <b>72 %</b><i style="--v:72%"></i></p></div>
 </article>
 <article class="region" id="souterrain">
 <div class="media"><img loading="lazy" width="1920" height="1080" src="photos/region_souterrain_1.jpg" alt="La grotte de Basalte"><img loading="lazy" width="1920" height="1080" src="photos/region_souterrain_2.jpg" alt="Les cristaux, au bord du lac de lave"></div>
 <div class="texte"><p class="devise">Ça accroche dans le noir</p><h3>Le souterrain <span>Basalte</span></h3>
 <p>Une grotte au-dessus d'un lac de lave. Le basalte accroche presque comme en ville, sauf là où la cendre s'est déposée.</p>
 <p class="conseil"><b>Conseil</b> On peut y rouler vite, à condition de connaître le tracé : la vue est courte.</p>
-<p class="tenue">Adhérence <b>86 %</b><i style="--v:86%"></i></p></div>
+<p class="tenue">Adhérence <b>86 %</b><i style="--v:86%"></i></p></div>
 </article>
 <article class="region" id="jungle">
 <div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_jungle.jpg" aria-label="Extrait en jeu : La jungle"><source src="videos/region_jungle.mp4" type="video/mp4"></video></div>
 <div class="texte"><p class="devise">Ça secoue</p><h3>La jungle <span>Canopée</span></h3>
 <p>Terre rouge, racines et mousse : la caisse saute et l'adhérence lâche par à-coups. Une piste étroite entre les arbres, puis une ville derrière sa muraille.</p>
 <p class="conseil"><b>Conseil</b> Évitez les coups de volant sur les bosses. Les engins lourds y sont plus stables.</p>
-<p class="tenue">Adhérence <b>74 %</b><i style="--v:74%"></i></p></div>
+<p class="tenue">Adhérence <b>74 %</b><i style="--v:74%"></i></p></div>
 </article></section>
 <section id="engins"><h2>Neuf engins</h2><p>Chaque engin est armé par des sponsors, qui y montent leurs propres armes : une à l'avant pour attaquer, une à l'arrière pour se défendre. Couleur, néons, armes et énergie se choisissent au garage.</p>
 <article class="engin" id="volt_sillage">
@@ -373,7 +388,7 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <h3 class="titre">L'écran de course</h3>
 <p>En haut à gauche, votre place, vos temps et l'écart avec vos voisins. En haut à droite, la carte. En bas à gauche, vos deux armes et leurs charges. En bas à droite, l'énergie, le blindage, le bouclier et la vitesse.</p>
 <a href="photos/affichage.jpg"><img loading="lazy" width="1920" height="1080" style="width:100%;height:auto;display:block;margin-top:20px" src="photos/affichage.jpg" alt="Écran de course de la Fougeral Rapace dans la ville, avec la place, la carte, les armes et le compteur"></a>
-<h3 class="titre">Cinq énergies au choix</h3><p>Chaque région a son carburant de référence, servi un tiers plus vite au stand. Le courant est le standard des villes. Pélagie roule à l'hydrogène, Canopée au bioéthanol, Haute-Cime et Basalte au méthanol.</p><ul class="energies"><li style="--c:#ff731a"><b>Essence</b>La référence, sans mauvaise surprise. Peut prendre feu.</li><li style="--c:#8ce640"><b>Bioéthanol</b>8 % de puissance en plus, mais il consomme davantage. Brûle rarement.</li><li style="--c:#4099ff"><b>Électrique</b>Départ brutal, sans boîte de vitesses. Se recharge en levant le pied. Lourd, et craint l'IEM et l'arc.</li><li style="--c:#bfe6ff"><b>Hydrogène</b>La plus grande autonomie et un plein très rapide. Un gros coup peut percer le réservoir.</li><li style="--c:#b38cff"><b>Méthanol</b>Le plus puissant (+15 %), mais il se vide très vite. Sa flamme est invisible.</li></ul>
+<h3 class="titre">Cinq énergies au choix</h3><p>Chaque région a son carburant de référence, servi un tiers plus vite au stand. Le courant est le standard des villes. Pélagie roule à l'hydrogène, Canopée au bioéthanol, Haute-Cime et Basalte au méthanol.</p><ul class="energies"><li style="--c:#ff731a"><b>Essence</b>La référence, sans mauvaise surprise. Peut prendre feu.</li><li style="--c:#8ce640"><b>Bioéthanol</b>8 % de puissance en plus, mais il consomme davantage. Brûle rarement.</li><li style="--c:#4099ff"><b>Électrique</b>Départ brutal, sans boîte de vitesses. Se recharge en levant le pied. Lourd, et craint l'IEM et l'arc.</li><li style="--c:#bfe6ff"><b>Hydrogène</b>La plus grande autonomie et un plein très rapide. Un gros coup peut percer le réservoir.</li><li style="--c:#b38cff"><b>Méthanol</b>Le plus puissant (+15 %), mais il se vide très vite. Sa flamme est invisible.</li></ul>
 <h3 class="titre">Régler sa course</h3>
 <ul class="choix"><li><b>Circuits</b>Huit, de la métropole à la grotte de lave.</li><li><b>Adversaires</b>De 0 à 23, sur quatre niveaux.</li><li><b>Tours</b>1, 2, 3 ou 5.</li><li><b>À deux</b>En écran partagé.</li><li><b>Cadeaux</b>Avec ou sans.</li><li><b>Aide</b>La trajectoire idéale peut s'afficher sur la route.</li></ul>
 </section>
@@ -381,10 +396,15 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </main>
 <footer>Ring Tournament est en développement : tout peut encore changer. Engins, marques et emblèmes sont inventés. Jeu réalisé avec Godot Engine (licence MIT) et l'aide de Claude (Anthropic). Images, vidéos et textes : tous droits réservés.</footer>
 <script>
-// Les extraits ne se chargent et ne tournent que lorsqu'ils sont à l'écran.
-const calme=matchMedia("(prefers-reduced-motion:reduce)").matches,films=document.querySelectorAll("video");
+// Les extraits ne se chargent et ne tournent que lorsqu'ils sont à l'écran ; en économie de données, on les lance soi-même.
+const calme=matchMedia("(prefers-reduced-motion:reduce)").matches||(navigator.connection||{}).saveData,
+films=document.querySelectorAll("video:not([controls])"),liens=[...document.querySelectorAll("nav a")];
 if(calme||!("IntersectionObserver"in window))films.forEach(v=>v.controls=true);
-else{const o=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting)x.target.play().catch(()=>{x.target.controls=true});else x.target.pause()}),{threshold:.25});films.forEach(v=>o.observe(v))}
+else{const o=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting)x.target.play().catch(e=>{if(e.name==="NotAllowedError")x.target.controls=true});else x.target.pause()}),{threshold:.25});films.forEach(v=>o.observe(v))}
+// Le menu suit la partie que l'on lit.
+if("IntersectionObserver"in window){const s=new IntersectionObserver(l=>l.forEach(x=>{if(!x.isIntersecting)return;
+liens.forEach(a=>{if(a.hash==="#"+x.target.id){a.setAttribute("aria-current","true");const d=a.parentElement;d.scrollTo({left:a.offsetLeft-d.offsetLeft-18,behavior:"smooth"})}else a.removeAttribute("aria-current")})}),{rootMargin:"-30% 0px -65%"});
+document.querySelectorAll("main>section[id]").forEach(x=>s.observe(x))}
 </script>
 </body>
 </html>
