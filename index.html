@@ -64,7 +64,7 @@ dt{font-family:var(--titre);font-style:italic;font-weight:700;color:var(--texte)
 .fiche li{padding:7px 0;border-top:1px solid var(--trait)}.fiche b{color:var(--texte);font:italic 700 1.35rem var(--titre)}
 .fiche i{display:block;height:5px;margin-top:6px;background:linear-gradient(90deg,var(--bleu) var(--v),var(--trait) 0)}
 .style{margin-top:52px}.style h3{color:var(--feu)}.qui{color:var(--doux);display:block}
-#style-force h3{color:var(--rouge)}#style-intelligence h3{color:var(--violet)}#style-mer h3{color:var(--bleu)}
+.ou{color:var(--doux);font-size:.62em;font-weight:600}
 .but{color:var(--feu);font-family:var(--titre);font-style:italic;font-size:1.1rem}
 .visages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(46%,200px),1fr));gap:24px 16px;margin-top:48px}
 .visages figure{margin:0}.visages img{aspect-ratio:4/5}.visages figcaption{margin-top:10px;font-size:.95rem;line-height:1.45;color:var(--doux)}
@@ -105,9 +105,16 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <div><h3>S'arrêter au stand</h3><p>Le plein d'abord, la réparation ensuite. À vous de choisir le bon tour. Dans la voie des stands et juste après, plus personne ne peut tirer.</p></div>
 <div><h3>Gérer son énergie</h3><p>À sec, l'engin n'a plus que 30 % de sa puissance. Les montées vident le réservoir. En descente, lever le pied en récupère un peu.</p></div>
 </div>
-<h3 class="titre">Le circuit piégé</h3>
-<figure style="margin:14px 0;max-width:860px"><img src="photos/pieges_jungle.jpg" alt="Un filet de câbles tendu sur la moitié gauche de la route, sous une lampe rouge ; à droite, l'autre filet est au sol" loading="lazy" width="1280" height="720"></figure>
-<p>Dans la forêt de Canopée, des braconniers ont posé dix paires de filets en travers de la route. Lampe rouge : le filet est tendu, et il vous freine d'un coup. Passez du côté bleu. Ou roulez sur la plaque du milieu : les filets s'inversent, et ceux qui vous suivent se font prendre. Les adversaires connaissent le truc aussi.</p>
+<h3 class="titre">Un piège par circuit</h3>
+<p>Les adversaires connaissent ces pièges, et certains s'y font prendre.</p>
+<div class="grille">
+<article class="arme"><img src="photos/pieges_jungle.jpg" alt="Un filet de câbles tendu sur la moitié gauche de la route, sous une lampe rouge" loading="lazy" width="1280" height="720"><h4>Canopée : les filets</h4><p>Des braconniers ont tendu des filets en travers de la route. Lampe rouge : le filet vous freine d'un coup. Passez du côté bleu, ou roulez sur la plaque du milieu : les filets s'inversent, et ceux qui vous suivent se font prendre.</p></article>
+<article class="arme"><img src="photos/piege_sauts.jpg" alt="Une plaque à chevrons bleus au sommet d'une bosse, entourée de neige" loading="lazy" width="1280" height="720"><h4>Haute-Cime : les sauts</h4><p>Au sommet de chaque bosse, une plaque à gravitons vous lance dans le vide. À côté, la poudreuse vous retient. Trois sauts de suite sans en manquer un donnent un turbo.</p></article>
+<article class="arme"><img src="photos/piege_glace.jpg" alt="La moitié droite de la route, brisée en plaques de glace flottantes" loading="lazy" width="1280" height="720"><h4>Boréale : la glace qui casse</h4><p>Chaque passage fissure la plaque. Balise orange : elle cède au prochain. Celui qui la casse laisse un trou d'eau aux suivants.</p></article>
+<article class="arme"><img src="photos/piege_vannes.jpg" alt="Des jets d'eau qui inondent la moitié gauche d'une rue au crépuscule" loading="lazy" width="1280" height="720"><h4>Héliade : les vannes</h4><p>Dans le quartier des citernes, un gyrophare orange annonce l'eau. Trois secondes plus tard, la moitié de la rue est inondée.</p></article>
+<article class="arme"><img src="photos/piege_sas.jpg" alt="Un portique à trois voies sous la mer, deux flèches bleues et un rideau rouge" loading="lazy" width="1280" height="720"><h4>Pélagie : les sas</h4><p>Dans le tunnel de verre, trois voies s'ouvrent et se ferment tour à tour. Voie bleue : le courant d'air vous pousse. Voie rouge : un rideau d'eau.</p></article>
+<article class="arme"><img src="photos/piege_air.jpg" alt="Une borne bleue et ses bouteilles d'air au bord d'une route de désert" loading="lazy" width="1280" height="720"><h4>Hors dôme : l'air compté</h4><p>Dans certaines épreuves de la campagne, votre réservoir d'air se vide hors des dômes. Les bornes bleues au bord de la route le remplissent. À sec, la vue se resserre et la puissance baisse.</p></article>
+</div>
 <h3 class="titre">Les cadeaux à ramasser</h3>
 <p>Ils sont posés en travers de la piste. On n'en porte qu'un à la fois. Les trois premiers sont partout, chaque région y ajoute le sien.</p>
 <div class="regles">
@@ -121,7 +128,7 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </div>
 </section>
 <section id="campagne"><h2>La campagne</h2>
-<p>Quatorze épreuves pour l'instant, avec des dialogues sur la grille et à la radio. Vous démarrez tout en bas, avec une épave. Une course finie, la suivante du tournoi vous attend. L'histoire, vous la découvrirez en jouant. Parti à contresens ? Un bandeau vous prévient, puis vous êtes remis en piste.</p>
+<p>Vingt épreuves pour l'instant, avec des dialogues sur la grille et à la radio. Vous démarrez tout en bas, avec une épave. Une course finie, la suivante du tournoi vous attend. L'histoire, vous la découvrirez en jouant. Parti à contresens ? Un bandeau vous prévient, puis vous êtes remis en piste.</p>
 <div class="grille">
 <article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_ticket.jpg" alt="La course du ticket">
 <h4>La course du ticket</h4><p class="but">Objectif : gagner, vous ou Kael</p><p>24 épaves sur une piste de terre pleine de virages, et vous partez dernier. Ni cadeaux, ni armes : rien que la conduite. La trajectoire idéale est dessinée au sol.</p></article>
@@ -130,7 +137,7 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_course.jpg" alt="La course de lancement">
 <h4>La course de lancement</h4><p class="but">Objectif : se faire remarquer</p><p>L'ouverture du tournoi. Votre moteur est bridé, les favoris s'envolent, et la place ne compte pas : il faut plaire aux sponsors, dans les loges.</p></article>
 <article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_tournoi.jpg" alt="Le tournoi">
-<h4>Le tournoi</h4><p class="but">Ville, région, nation, anneau</p><p>Des qualifications à courir dans l'ordre de votre choix pour gagner des jetons, puis les grandes courses, bien plus serrées. La ville et la région sont jouables.</p></article>
+<h4>Le tournoi</h4><p class="but">Ville, région, nation, anneau</p><p>Des qualifications à courir dans l'ordre de votre choix pour gagner des jetons, puis les grandes courses, bien plus serrées. La ville, la région et la nation sont jouables.</p></article>
 <article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_contrat.jpg" alt="Contrat Dunaé, à Héliade">
 <h4>Contrat Dunaé, à Héliade</h4><p class="but">Objectif : finir dans les quinze</p><p>Votre premier sponsor demande des services pendant la course : passer un pilote précis, traverser le quartier sans gros choc. Ils rapportent du prestige.</p></article>
 <article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_halden.jpg" alt="Contrat Halden, à Boréale">
@@ -145,6 +152,8 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <h4>Votre garage</h4><p class="but">Presque vide au début</p><p>Une lampe, une bâche et une voiture en ruine. Pneus, moteur, peintures et armes arrivent au fil des courses.</p></article>
 <article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_carnet.jpg" alt="Le carnet et les archives">
 <h4>Le carnet et les archives</h4><p class="but">Ils se remplissent en jouant</p><p>Un carnet de souvenirs avec ses croquis, et des fiches sur les gens et le monde, complétées à chaque épreuve.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_succes.jpg" alt="Les succès">
+<h4>Les succès</h4><p class="but">Vingt-cinq, dont six cachés</p><p>Chaque partie garde les siens. Certains demandent de l'adresse, d'autres de tomber dans le bon piège.</p></article>
 <article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_arbre.jpg" alt="L&#x27;arbre de compétences">
 <h4>L'arbre de compétences</h4><p class="but">24 compétences, quatre branches</p><p>Le prestige gagné s'y dépense : pilotage, armes, défense, mécanique. Certains stades ne s'ouvrent qu'en avançant dans la campagne.</p></article></div>
 <div class="visages">
@@ -187,14 +196,14 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <p class="tenue">Adhérence <b>84 %</b><i style="--v:84%"></i></p></div>
 </article>
 <article class="region" id="montagne">
-<div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_montagne.jpg" aria-label="Extrait en jeu : La montagne"><source src="videos/region_montagne.mp4" type="video/mp4"></video></div>
-<div class="texte"><p class="devise">Ça grimpe</p><h3>La montagne <span>Haute-Cime</span></h3>
+<div class="media"><img loading="lazy" width="1920" height="1080" src="photos/region_montagne_1.jpg" alt="La montée vers le dôme des cimes"><img loading="lazy" width="1920" height="1080" src="photos/region_montagne_2.jpg" alt="Une galerie contre les avalanches"></div>
+<div class="texte"><p class="devise">Ça grimpe, ça saute</p><h3>La montagne <span>Haute-Cime</span></h3>
 <p>Des lacets, des galeries, de la neige tassée. La montée vide le réservoir, la descente en rend une partie si vous levez le pied.</p>
 <p class="conseil"><b>Conseil</b> Faites glisser l'arrière dans les épingles, et gardez de l'énergie pour le haut.</p>
 <p class="tenue">Adhérence <b>72 %</b><i style="--v:72%"></i></p></div>
 </article>
 <article class="region" id="souterrain">
-<div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_souterrain.jpg" aria-label="Extrait en jeu : Le souterrain"><source src="videos/region_souterrain.mp4" type="video/mp4"></video></div>
+<div class="media"><img loading="lazy" width="1920" height="1080" src="photos/region_souterrain_1.jpg" alt="La grotte de Basalte"><img loading="lazy" width="1920" height="1080" src="photos/region_souterrain_2.jpg" alt="Les cristaux, au bord du lac de lave"></div>
 <div class="texte"><p class="devise">Ça accroche dans le noir</p><h3>Le souterrain <span>Basalte</span></h3>
 <p>Une grotte au-dessus d'un lac de lave. Le basalte accroche presque comme en ville, sauf là où la cendre s'est déposée.</p>
 <p class="conseil"><b>Conseil</b> On peut y rouler vite, à condition de connaître le tracé : la vue est courte.</p>
@@ -207,12 +216,13 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <p class="conseil"><b>Conseil</b> Évitez les coups de volant sur les bosses. Les engins lourds y sont plus stables.</p>
 <p class="tenue">Adhérence <b>74 %</b><i style="--v:74%"></i></p></div>
 </article></section>
-<section id="engins"><h2>Neuf engins</h2><p>Chaque engin a un style, et le style décide des armes qu'il peut monter : une à l'avant pour attaquer, une à l'arrière pour se défendre. Couleur, néons, armes et énergie se choisissent au garage.</p>
+<section id="engins"><h2>Neuf engins</h2><p>Chaque engin est armé par des sponsors, qui y montent leurs propres armes : une à l'avant pour attaquer, une à l'arrière pour se défendre. Couleur, néons, armes et énergie se choisissent au garage.</p>
 <article class="engin" id="volt_sillage">
 <a class="grande" href="photos/volt_sillage_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_sillage_avant.jpg" alt="Abyssane Sillage, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">Percée de part en part</p><h3>Abyssane Sillage <span>Mer</span></h3>
+<div class="texte"><p class="devise">Percée de part en part</p><h3>Abyssane Sillage</h3>
 <p>Deux tunnels d'air la traversent du museau à la poupe, bordés de néon bleu. L'air passe dedans au lieu de la freiner : c'est la plus fine des voitures.</p>
 <p class="marque"><img src="marques/abyssane.svg" width="44" height="44" alt="">Abyssane, Pélagie</p>
+<p class="infos">Armé par Aerolis, Korva</p>
 <ul class="fiche"><li><b>1260</b> kg</li><li><b>80</b> points de bouclier<i style="--v:59%"></i></li><li>recharge après <b>4</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/volt_sillage_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_sillage_arriere.jpg" alt="Abyssane Sillage, vue arrière"></a>
 <a href="photos/volt_sillage_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_sillage_profil.jpg" alt="Abyssane Sillage, de profil"></a>
@@ -220,9 +230,10 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </article>
 <article class="engin" id="volt_rapace">
 <a class="grande" href="photos/volt_rapace_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_rapace_avant.jpg" alt="Fougeral Rapace, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">La prédatrice</p><h3>Fougeral Rapace <span>Agilité</span></h3>
+<div class="texte"><p class="devise">La prédatrice</p><h3>Fougeral Rapace</h3>
 <p>Rouge sang, ailes tendues, double aileron. Elle colle, tire et repart avant la riposte.</p>
 <p class="marque"><img src="marques/fougeral.svg" width="44" height="44" alt="">Fougeral, Canopée</p>
+<p class="infos">Armé par Helix Genomics, Lumen Pharma</p>
 <ul class="fiche"><li><b>1300</b> kg</li><li><b>90</b> points de bouclier<i style="--v:67%"></i></li><li>recharge après <b>4,5</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/volt_rapace_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_rapace_arriere.jpg" alt="Fougeral Rapace, vue arrière"></a>
 <a href="photos/volt_rapace_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_rapace_profil.jpg" alt="Fougeral Rapace, de profil"></a>
@@ -230,9 +241,10 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </article>
 <article class="engin" id="volt_hyper">
 <a class="grande" href="photos/volt_hyper_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_hyper_avant.jpg" alt="Solvarre Hyper, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">La longue flèche</p><h3>Solvarre Hyper <span>Agilité</span></h3>
+<div class="texte"><p class="devise">La longue flèche</p><h3>Solvarre Hyper</h3>
 <p>Nez plongeant, ligne de feux d'un bord à l'autre, tout pour la vitesse. Elle préfère ne pas être touchée.</p>
 <p class="marque"><img src="marques/solvarre.svg" width="44" height="44" alt="">Solvarre, Héliade</p>
+<p class="infos">Armé par Vanta Energy, Dunaé</p>
 <ul class="fiche"><li><b>1300</b> kg</li><li><b>85</b> points de bouclier<i style="--v:63%"></i></li><li>recharge après <b>5</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/volt_hyper_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_hyper_arriere.jpg" alt="Solvarre Hyper, vue arrière"></a>
 <a href="photos/volt_hyper_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_hyper_profil.jpg" alt="Solvarre Hyper, de profil"></a>
@@ -240,9 +252,10 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </article>
 <article class="engin" id="arc_fauve">
 <a class="grande" href="photos/arc_fauve_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/arc_fauve_avant.jpg" alt="Arc Fauve, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">La moto</p><h3>Arc Fauve <span>Agilité</span></h3>
+<div class="texte"><p class="devise">La moto</p><h3>Arc Fauve</h3>
 <p>300 kg et un moteur qui hurle à 12 000 tours. Le plus petit bouclier du plateau, mais il revient très vite.</p>
 <p class="marque"><img src="marques/fougeral.svg" width="44" height="44" alt="">Fougeral, Canopée</p>
+<p class="infos">Armé par Helix Genomics, Lumen Pharma</p>
 <ul class="fiche"><li><b>300</b> kg</li><li><b>60</b> points de bouclier<i style="--v:44%"></i></li><li>recharge après <b>3,5</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/arc_fauve_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/arc_fauve_arriere.jpg" alt="Arc Fauve, vue arrière"></a>
 <a href="photos/arc_fauve_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/arc_fauve_profil.jpg" alt="Arc Fauve, de profil"></a>
@@ -250,9 +263,10 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </article>
 <article class="engin" id="volt_gt">
 <a class="grande" href="photos/volt_gt_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_gt_avant.jpg" alt="Cairnac GT, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">La combattante</p><h3>Cairnac GT <span>Force</span></h3>
+<div class="texte"><p class="devise">La combattante</p><h3>Cairnac GT</h3>
 <p>Large, basse, solide. Elle porte les missiles et encaisse assez pour choisir son moment.</p>
 <p class="marque"><img src="marques/cairnac.svg" width="44" height="44" alt="">Cairnac, Haute-Cime</p>
+<p class="infos">Armé par Kurogane Heavy, Talvik</p>
 <ul class="fiche"><li><b>1300</b> kg</li><li><b>120</b> points de bouclier<i style="--v:89%"></i></li><li>recharge après <b>6</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/volt_gt_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_gt_arriere.jpg" alt="Cairnac GT, vue arrière"></a>
 <a href="photos/volt_gt_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_gt_profil.jpg" alt="Cairnac GT, de profil"></a>
@@ -260,9 +274,10 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </article>
 <article class="engin" id="volt_strike">
 <a class="grande" href="photos/volt_strike_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_strike_avant.jpg" alt="Cairnac Strike, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">Le bélier</p><h3>Cairnac Strike <span>Force</span></h3>
-<p>Le plus gros bouclier du jeu. Quand elle sort son canon électrique, il vaut mieux ne pas être droit devant.</p>
+<div class="texte"><p class="devise">Le bélier</p><h3>Cairnac Strike</h3>
+<p>Le plus gros bouclier du jeu. Quand elle sort ses missiles, il vaut mieux ne pas être droit devant.</p>
 <p class="marque"><img src="marques/cairnac.svg" width="44" height="44" alt="">Cairnac, Haute-Cime</p>
+<p class="infos">Armé par Kurogane Heavy, Talvik</p>
 <ul class="fiche"><li><b>1300</b> kg</li><li><b>135</b> points de bouclier<i style="--v:100%"></i></li><li>recharge après <b>6,5</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/volt_strike_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_strike_arriere.jpg" alt="Cairnac Strike, vue arrière"></a>
 <a href="photos/volt_strike_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_strike_profil.jpg" alt="Cairnac Strike, de profil"></a>
@@ -270,9 +285,10 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </article>
 <article class="engin" id="volt_oracle">
 <a class="grande" href="photos/volt_oracle_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_oracle_avant.jpg" alt="Noctevia Oracle, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">Celle qui voit venir</p><h3>Noctevia Oracle <span>Intelligence</span></h3>
+<div class="texte"><p class="devise">Celle qui voit venir</p><h3>Noctevia Oracle</h3>
 <p>Violette, hérissée de dérives. Elle ne casse pas forcément l'adversaire : elle éteint ses armes ou brouille sa direction.</p>
 <p class="marque"><img src="marques/noctevia.svg" width="44" height="44" alt="">Noctevia, Nova-Centrale</p>
+<p class="infos">Armé par Synapse Link, Tessera, Strata Air, Pixel Forge, Zenko</p>
 <ul class="fiche"><li><b>1240</b> kg</li><li><b>100</b> points de bouclier<i style="--v:74%"></i></li><li>recharge après <b>5</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/volt_oracle_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_oracle_arriere.jpg" alt="Noctevia Oracle, vue arrière"></a>
 <a href="photos/volt_oracle_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_oracle_profil.jpg" alt="Noctevia Oracle, de profil"></a>
@@ -280,9 +296,10 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </article>
 <article class="engin" id="arc_trident">
 <a class="grande" href="photos/arc_trident_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/arc_trident_avant.jpg" alt="Arc Trident, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">Le trois-roues</p><h3>Arc Trident <span>Intelligence</span></h3>
+<div class="texte"><p class="devise">Le trois-roues</p><h3>Arc Trident</h3>
 <p>Deux roues devant, une grosse roue derrière. Léger et électrique, il part comme une décharge.</p>
 <p class="marque"><img src="marques/noctevia.svg" width="44" height="44" alt="">Noctevia, Nova-Centrale</p>
+<p class="infos">Armé par Synapse Link, Tessera, Strata Air, Pixel Forge, Zenko</p>
 <ul class="fiche"><li><b>520</b> kg</li><li><b>80</b> points de bouclier<i style="--v:59%"></i></li><li>recharge après <b>4,5</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/arc_trident_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/arc_trident_arriere.jpg" alt="Arc Trident, vue arrière"></a>
 <a href="photos/arc_trident_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/arc_trident_profil.jpg" alt="Arc Trident, de profil"></a>
@@ -290,62 +307,75 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </article>
 <article class="engin" id="glide_hover">
 <a class="grande" href="photos/glide_hover_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/glide_hover_avant.jpg" alt="Glide, vue de trois quarts avant"></a>
-<div class="texte"><p class="devise">L'aéroglisseur</p><h3>Glide <span>Intelligence</span></h3>
+<div class="texte"><p class="devise">L'aéroglisseur</p><h3>Glide</h3>
 <p>Aucune roue : il flotte. Il glisse en virage, demande d'anticiper et possède la plus haute vitesse de pointe.</p>
 <p class="marque"><img src="marques/givrane.svg" width="44" height="44" alt="">Givrane, Boréale</p>
+<p class="infos">Armé par Kairos Dynamics, Halden</p>
 <ul class="fiche"><li><b>900</b> kg</li><li><b>90</b> points de bouclier<i style="--v:67%"></i></li><li>recharge après <b>5</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/glide_hover_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/glide_hover_arriere.jpg" alt="Glide, vue arrière"></a>
 <a href="photos/glide_hover_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/glide_hover_profil.jpg" alt="Glide, de profil"></a>
 <video muted loop playsinline preload="none" width="1280" height="720" poster="videos/engin_glide_hover.jpg" aria-label="Glide en course"><source src="videos/engin_glide_hover.mp4" type="video/mp4"></video></div>
 </article></section>
-<section id="attaques"><h2>Vingt attaques</h2><p>Une à l'avant, une à l'arrière, à choisir selon le style de l'engin. Chaque arme sort de la carrosserie, vise, tire et se replie.</p><section class="style" id="style-agilité"><h3>Agilité</h3><p>Rapides et de contact, pour se faufiler et harceler. <span class="qui">Fougeral Rapace, Solvarre Hyper, Arc Fauve</span></p><div class="grille">
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_needles.jpg" aria-label="Canons à aiguilles"><source src="videos/arme_needles.mp4" type="video/mp4"></video>
-<h4>Canons à aiguilles <span class="av">avant</span></h4><p>Rafales rapides à visée automatique. Une aiguille bien placée crève un pneu.</p><p class="infos">portée 135 m · 3 charges · recharge 5 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_arc.jpg" aria-label="Arc électrique"><source src="videos/arme_arc.mp4" type="video/mp4"></video>
-<h4>Arc électrique <span class="av">avant</span></h4><p>Décharge à bout portant sur l'engin d'à côté : son moteur se coupe.</p><p class="infos">portée 128 m · 2 charges · recharge 6 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_rockets.jpg" aria-label="Salve de roquettes"><source src="videos/arme_rockets.mp4" type="video/mp4"></video>
-<h4>Salve de roquettes <span class="av">avant</span></h4><p>Six roquettes partent en rafale de l'aile avant et explosent en série.</p><p class="infos">portée 143 m · 2 charges · recharge 7 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_spikes.jpg" aria-label="Herse"><source src="videos/arme_spikes.mp4" type="video/mp4"></video>
-<h4>Herse <span class="ar">arrière</span></h4><p>Un tapis de pointes largué derrière soi : les pneus du poursuivant n'y survivent pas.</p><p class="infos">2 charges · recharge 8 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_oil.jpg" aria-label="Nappe d&#x27;huile"><source src="videos/arme_oil.mp4" type="video/mp4"></video>
-<h4>Nappe d'huile <span class="ar">arrière</span></h4><p>Une flaque glissante. Celui qui roule dedans perd son adhérence.</p><p class="infos">2 charges · recharge 8 s</p></article></div></section><section class="style" id="style-force"><h3>Force</h3><p>Lourdes : gros dégâts, pousser et casser. <span class="qui">Cairnac GT, Cairnac Strike</span></p><div class="grille">
+<section id="attaques"><h2>Vingt-six attaques, seize sponsors</h2><p>Les grandes maisons ne paient pas des pilotes pour l'amour du sport. Chacune fait rouler la technologie qu'elle a mise au point, devant ses clients et ses rivales : une course gagnée avec ses armes pèse dans les négociations du lendemain. Alors elles courtisent les meilleurs. Plus vous montez au classement, plus les contrats deviennent sérieux.</p><p>Chaque arme sort de la carrosserie, vise, tire et se replie.</p><section class="style"><h3>Kurogane Heavy <span class="ou">Haute-Cime et Basalte</span></h3><p>Les mines et les fonderies. La maison vend de l'acier : elle montre ce qu'il fait à celui des autres.</p><div class="grille">
 <article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_missiles.jpg" aria-label="Lance-missiles"><source src="videos/arme_missiles.mp4" type="video/mp4"></video>
 <h4>Lance-missiles <span class="av">avant</span></h4><p>Le missile suit la piste jusqu'à l'engin de devant. La plus longue portée du jeu.</p><p class="infos">portée 165 m · 2 charges · recharge 7 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_railgun.jpg" aria-label="Canon électrique"><source src="videos/arme_railgun.mp4" type="video/mp4"></video>
-<h4>Canon électrique <span class="av">avant</span></h4><p>Il se charge, puis tire un rayon instantané : gros dégâts et fort recul sur la cible.</p><p class="infos">portée 150 m · 2 charges · recharge 8 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_sticky.jpg" aria-label="Bombe collante"><source src="videos/arme_sticky.mp4" type="video/mp4"></video>
-<h4>Bombe collante <span class="av">avant</span></h4><p>Elle se colle à l'engin touché, puis saute au moindre choc.</p><p class="infos">portée 135 m · 2 charges · recharge 8 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_mine.jpg" aria-label="Mine de contact"><source src="videos/arme_mine.mp4" type="video/mp4"></video>
-<h4>Mine de contact <span class="ar">arrière</span></h4><p>Posée sur la piste, elle explose au passage. Elle peut achever un engin abîmé.</p><p class="infos">2 charges · recharge 9 s</p></article>
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_rockets.jpg" aria-label="Salve de roquettes"><source src="videos/arme_rockets.mp4" type="video/mp4"></video>
+<h4>Salve de roquettes <span class="av">avant</span></h4><p>Six roquettes partent en rafale de l'aile avant et explosent en série.</p><p class="infos">portée 143 m · 2 charges · recharge 7 s</p></article>
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_arc.jpg" aria-label="Arc électrique"><source src="videos/arme_arc.mp4" type="video/mp4"></video>
+<h4>Arc électrique <span class="av">avant</span></h4><p>Décharge à bout portant sur l'engin d'à côté : son moteur se coupe.</p><p class="infos">portée 128 m · 2 charges · recharge 6 s</p></article>
 <article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_mortar.jpg" aria-label="Mortier arrière"><source src="videos/arme_mortar.mp4" type="video/mp4"></video>
 <h4>Mortier arrière <span class="ar">arrière</span></h4><p>Un obus tiré en cloche vers l'arrière, qui retombe sur les poursuivants.</p><p class="infos">portée 120 m · 2 charges · recharge 8 s</p></article>
 <article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_rear_missile.jpg" aria-label="Missile arrière"><source src="videos/arme_rear_missile.mp4" type="video/mp4"></video>
-<h4>Missile arrière <span class="ar">arrière</span></h4><p>Un gros missile sort de la poupe, monte, puis plonge sur celui qui suit.</p><p class="infos">portée 150 m · 1 charge · recharge 9 s</p></article></div></section><section class="style" id="style-intelligence"><h3>Intelligence</h3><p>Électronique : drones, leurres, piratage et brouillage. <span class="qui">Noctevia Oracle, Arc Trident, Glide</span></p><div class="grille">
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_emp.jpg" aria-label="Canon IEM"><source src="videos/arme_emp.mp4" type="video/mp4"></video>
-<h4>Canon IEM <span class="av">avant</span></h4><p>Une onde vers l'avant. Pendant 3 secondes, la cible n'a plus ni turbo ni armes.</p><p class="infos">portée 120 m · 2 charges · recharge 9 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_drone.jpg" aria-label="Drone chasseur"><source src="videos/arme_drone.mp4" type="video/mp4"></video>
-<h4>Drone chasseur <span class="av">avant</span></h4><p>Il décolle, rattrape seul l'engin de devant et le mitraille.</p><p class="infos">portée 150 m · 1 charge · recharge 12 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_hack.jpg" aria-label="Piratage"><source src="videos/arme_hack.mp4" type="video/mp4"></video>
-<h4>Piratage <span class="av">avant</span></h4><p>Il verrouille une cible proche et brouille sa direction pendant 2 secondes.</p><p class="infos">portée 128 m · 2 charges · recharge 9 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_swarm.jpg" aria-label="Essaim"><source src="videos/arme_swarm.mp4" type="video/mp4"></video>
-<h4>Essaim <span class="av">avant</span></h4><p>Quatre micro-missiles montent ensemble, puis plongent sur leur proie.</p><p class="infos">portée 150 m · 2 charges · recharge 9 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_smoke.jpg" aria-label="Écran de fumée"><source src="videos/arme_smoke.mp4" type="video/mp4"></video>
-<h4>Écran de fumée <span class="ar">arrière</span></h4><p>Un nuage noir qui aveugle les poursuivants et brouille leur visée.</p><p class="infos">1 charge · recharge 10 s</p></article>
-<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_decoy.jpg" aria-label="Leurre holographique"><source src="videos/arme_decoy.mp4" type="video/mp4"></video>
-<h4>Leurre holographique <span class="ar">arrière</span></h4><p>Une copie de votre engin en hologramme. Missiles et drones s'y trompent.</p><p class="infos">1 charge · recharge 10 s</p></article></div></section><section class="style" id="style-mer"><h3>Mer</h3><p>Pression et son : les trois attaques réservées à la Sillage. <span class="qui">Abyssane Sillage</span></p><div class="grille">
+<h4>Missile arrière <span class="ar">arrière</span></h4><p>Un gros missile sort de la poupe, monte, puis plonge sur celui qui suit.</p><p class="infos">portée 150 m · 1 charge · recharge 9 s</p></article></div></section><section class="style"><h3>Talvik <span class="ou">Haute-Cime</span></h3><p>Le fabricant de pneus s'est mis aux explosifs de carrière, et tient à ce que ça se sache.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_sticky.jpg" aria-label="Bombe collante"><source src="videos/arme_sticky.mp4" type="video/mp4"></video>
+<h4>Bombe collante <span class="av">avant</span></h4><p>Elle se colle à l'engin touché, puis saute au moindre choc.</p><p class="infos">portée 135 m · 2 charges · recharge 8 s</p></article>
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_mine.jpg" aria-label="Mine de contact"><source src="videos/arme_mine.mp4" type="video/mp4"></video>
+<h4>Mine de contact <span class="ar">arrière</span></h4><p>Posée sur la piste, elle explose au passage. Elle peut achever un engin abîmé.</p><p class="infos">2 charges · recharge 9 s</p></article></div></section><section class="style"><h3>Syndicat des fondeurs <span class="ou">Basalte</span></h3><p>Les ouvriers des fours n'ont pas de laboratoire. Ils courent avec ce qui traîne à l'atelier, sous le nez de Kurogane.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_spikes.jpg" aria-label="Herse"><source src="videos/arme_spikes.mp4" type="video/mp4"></video>
+<h4>Herse <span class="ar">arrière</span></h4><p>Un tapis de pointes largué derrière soi : les pneus du poursuivant n'y survivent pas.</p><p class="infos">2 charges · recharge 8 s</p></article>
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_oil.jpg" aria-label="Nappe d&#x27;huile"><source src="videos/arme_oil.mp4" type="video/mp4"></video>
+<h4>Nappe d'huile <span class="ar">arrière</span></h4><p>Une flaque glissante. Celui qui roule dedans perd son adhérence.</p><p class="infos">2 charges · recharge 8 s</p></article></div></section><section class="style"><h3>Kairos Dynamics <span class="ou">Boréale</span></h3><p>La maison des rideaux et des boucliers. Si son canon les bouscule, qui d'autre pourrait les fabriquer ?</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_railgun.jpg" aria-label="Canon électrique"><source src="videos/arme_railgun.mp4" type="video/mp4"></video>
+<h4>Canon électrique <span class="av">avant</span></h4><p>Il se charge, puis tire un rayon instantané : gros dégâts et fort recul sur la cible.</p><p class="infos">portée 150 m · 2 charges · recharge 8 s</p></article></div></section><section class="style"><h3>Halden <span class="ou">Boréale</span></h3><p>Elle chronomètre la course et refroidit les bobines de Kairos. Son azote est sa meilleure publicité.</p><div class="grille">
+<article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_cryo.jpg" alt="Jet d&#x27;azote">
+<h4>Jet d'azote <span class="av">avant</span></h4><p>Tenu dans le jet, un engin se couvre de givre : il peine, puis gèle à cœur et glisse.</p><p class="infos">portée 30 m · 2 charges · recharge 8 s</p></article>
+<article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_frost.jpg" alt="Ruban de gel">
+<h4>Ruban de gel <span class="ar">arrière</span></h4><p>Un long ruban de verglas derrière vous. Plus d'adhérence pour qui roule dessus.</p><p class="infos">2 charges · recharge 9 s</p></article></div></section><section class="style"><h3>Vanta Energy <span class="ou">Héliade</span></h3><p>Elle décide quelle ville reçoit du courant. En course, elle rappelle à qui appartient le soleil.</p><div class="grille">
+<article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_lens.jpg" alt="Loupe">
+<h4>Loupe <span class="av">avant</span></h4><p>Un rayon solaire qui brûle de plus en plus la même cible. Insister fait surchauffer la lentille.</p><p class="infos">portée 120 m · 3 charges · recharge 5,5 s</p></article></div></section><section class="style"><h3>Dunaé <span class="ou">Héliade</span></h3><p>Une verrerie qui veut les contrats des panneaux de l'anneau. Elle court pour être prise au sérieux.</p><div class="grille">
+<article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_shards.jpg" alt="Éclats">
+<h4>Éclats <span class="av">avant</span></h4><p>Une rafale de lames de verre, ravageuse. Chaque salve entame votre propre protection.</p><p class="infos">portée 90 m · 2 charges · recharge 6,5 s</p></article>
+<article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_pour.jpg" alt="Coulée">
+<h4>Coulée <span class="ar">arrière</span></h4><p>Du verre en fusion sur la route : il brûle et fait glisser, puis durcit en arêtes.</p><p class="infos">2 charges · recharge 9 s</p></article></div></section><section class="style"><h3>Aerolis <span class="ou">Pélagie</span></h3><p>Les lancements et les vols vers l'orbite. Son souffle traverse les boucliers de Kairos, et c'est voulu.</p><div class="grille">
+<article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_sonic.jpg" alt="Lance sonique">
+<h4>Lance sonique <span class="av">avant</span></h4><p>Un faisceau droit qui traverse tous les engins alignés, même leur bouclier.</p><p class="infos">portée 120 m · 2 charges · recharge 8 s</p></article></div></section><section class="style"><h3>Korva <span class="ou">Pélagie</span></h3><p>La boisson des pilotes, et tout ce qui tient sous pression.</p><div class="grille">
 <article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_surge.jpg" alt="Onde de choc">
 <h4>Onde de choc <span class="av">avant</span></h4><p>Un souffle à courte portée qui repousse, soulève et met en travers tout ce qui est devant.</p><p class="infos">portée 33 m · 2 charges · recharge 7 s</p></article>
-<article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_sonic.jpg" alt="Lance sonique">
-<h4>Lance sonique <span class="av">avant</span></h4><p>Un faisceau droit qui traverse tous les engins alignés, même leur bouclier.</p><p class="infos">portée 120 m · 2 charges · recharge 8 s</p></article>
 <article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_wake.jpg" alt="Mur de sillage">
-<h4>Mur de sillage <span class="ar">arrière</span></h4><p>Un mur de vapeur en travers de la route : il freine, fait glisser et arrête les projectiles.</p><p class="infos">2 charges · recharge 9 s</p></article></div></section></section>
+<h4>Mur de sillage <span class="ar">arrière</span></h4><p>Un mur de vapeur en travers de la route : il freine, fait glisser et arrête les projectiles.</p><p class="infos">2 charges · recharge 9 s</p></article></div></section><section class="style"><h3>Helix Genomics <span class="ou">Canopée</span></h3><p>Des filtres vivants pour les dômes. Les ronces et le venin viennent des mêmes serres.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_needles.jpg" aria-label="Aiguilles à venin"><source src="videos/arme_needles.mp4" type="video/mp4"></video>
+<h4>Aiguilles à venin <span class="av">avant</span></h4><p>Une rafale à visée automatique. Le venin ronge ensuite le blindage, plus fort à chaque aiguille.</p><p class="infos">portée 135 m · 3 charges · recharge 5 s</p></article>
+<article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_brambles.jpg" alt="Ronces">
+<h4>Ronces <span class="ar">arrière</span></h4><p>Des tiges prennent racine en travers de la route : elles retiennent et crèvent les pneus.</p><p class="infos">2 charges · recharge 9 s</p></article></div></section><section class="style"><h3>Lumen Pharma <span class="ou">Canopée</span></h3><p>Les médicaments du monde sous dôme. Ses frelons servaient à polliniser.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_swarm.jpg" aria-label="Essaim"><source src="videos/arme_swarm.mp4" type="video/mp4"></video>
+<h4>Essaim <span class="av">avant</span></h4><p>Quatre frelons chercheurs montent ensemble, puis plongent sur leur proie.</p><p class="infos">portée 150 m · 2 charges · recharge 9 s</p></article></div></section><section class="style"><h3>Synapse Link <span class="ou">Nova-Centrale</span></h3><p>Les réseaux. Elle montre qu'elle peut entrer partout, y compris chez vous.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_hack.jpg" aria-label="Piratage"><source src="videos/arme_hack.mp4" type="video/mp4"></video>
+<h4>Piratage <span class="av">avant</span></h4><p>Il verrouille une cible proche et brouille sa direction pendant 2 secondes.</p><p class="infos">portée 128 m · 2 charges · recharge 9 s</p></article></div></section><section class="style"><h3>Tessera <span class="ou">Nova-Centrale</span></h3><p>De l'électronique de puissance, vendue à ceux qui veulent pouvoir éteindre les autres.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_emp.jpg" aria-label="Canon IEM"><source src="videos/arme_emp.mp4" type="video/mp4"></video>
+<h4>Canon IEM <span class="av">avant</span></h4><p>Une onde vers l'avant. Pendant 3 secondes, la cible n'a plus ni turbo ni armes.</p><p class="infos">portée 120 m · 2 charges · recharge 9 s</p></article></div></section><section class="style"><h3>Strata Air <span class="ou">Nova-Centrale</span></h3><p>Des voitures volantes pour les beaux quartiers. Le drone en est le petit frère.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_drone.jpg" aria-label="Drone chasseur"><source src="videos/arme_drone.mp4" type="video/mp4"></video>
+<h4>Drone chasseur <span class="av">avant</span></h4><p>Il décolle, rattrape seul l'engin de devant et le mitraille.</p><p class="infos">portée 150 m · 1 charge · recharge 12 s</p></article></div></section><section class="style"><h3>Pixel Forge <span class="ou">Nova-Centrale</span></h3><p>Les hologrammes de la ville. Si un missile s'y trompe, les passants aussi.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_decoy.jpg" aria-label="Leurre holographique"><source src="videos/arme_decoy.mp4" type="video/mp4"></video>
+<h4>Leurre holographique <span class="ar">arrière</span></h4><p>Une copie de votre engin en hologramme. Missiles et drones s'y trompent.</p><p class="infos">1 charge · recharge 10 s</p></article></div></section><section class="style"><h3>Zenko Motors <span class="ou">Nova-Centrale</span></h3><p>Un constructeur qui préfère qu'on ne voie pas ses prototypes de trop près.</p><div class="grille">
+<article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_smoke.jpg" aria-label="Écran de fumée"><source src="videos/arme_smoke.mp4" type="video/mp4"></video>
+<h4>Écran de fumée <span class="ar">arrière</span></h4><p>Un nuage noir qui aveugle les poursuivants et brouille leur visée.</p><p class="infos">1 charge · recharge 10 s</p></article></div></section></section>
 <section id="reglages"><h2>Écran et réglages</h2>
 <h3 class="titre">L'écran de course</h3>
 <p>En haut à gauche, votre place, vos temps et l'écart avec vos voisins. En haut à droite, la carte. En bas à gauche, vos deux armes et leurs charges. En bas à droite, l'énergie, le blindage, le bouclier et la vitesse.</p>
 <a href="photos/affichage.jpg"><img loading="lazy" width="1920" height="1080" style="width:100%;height:auto;display:block;margin-top:20px" src="photos/affichage.jpg" alt="Écran de course de la Fougeral Rapace dans la ville, avec la place, la carte, les armes et le compteur"></a>
-<h3 class="titre">Cinq énergies au choix</h3><ul class="energies"><li style="--c:#ff731a"><b>Essence</b>La référence, sans mauvaise surprise. Peut prendre feu.</li><li style="--c:#8ce640"><b>Bioéthanol</b>8 % de puissance en plus, mais il consomme davantage. Brûle rarement.</li><li style="--c:#4099ff"><b>Électrique</b>Départ brutal, sans boîte de vitesses. Se recharge en levant le pied. Lourd, et craint l'IEM et l'arc.</li><li style="--c:#bfe6ff"><b>Hydrogène</b>La plus grande autonomie et un plein très rapide. Un gros coup peut percer le réservoir.</li><li style="--c:#b38cff"><b>Méthanol</b>Le plus puissant (+15 %), mais il se vide très vite. Sa flamme est invisible.</li></ul>
+<h3 class="titre">Cinq énergies au choix</h3><p>Chaque région a son carburant de référence, servi un tiers plus vite au stand. Le courant est le standard des villes. Pélagie roule à l'hydrogène, Canopée au bioéthanol, Haute-Cime et Basalte au méthanol.</p><ul class="energies"><li style="--c:#ff731a"><b>Essence</b>La référence, sans mauvaise surprise. Peut prendre feu.</li><li style="--c:#8ce640"><b>Bioéthanol</b>8 % de puissance en plus, mais il consomme davantage. Brûle rarement.</li><li style="--c:#4099ff"><b>Électrique</b>Départ brutal, sans boîte de vitesses. Se recharge en levant le pied. Lourd, et craint l'IEM et l'arc.</li><li style="--c:#bfe6ff"><b>Hydrogène</b>La plus grande autonomie et un plein très rapide. Un gros coup peut percer le réservoir.</li><li style="--c:#b38cff"><b>Méthanol</b>Le plus puissant (+15 %), mais il se vide très vite. Sa flamme est invisible.</li></ul>
 <h3 class="titre">Régler sa course</h3>
-<ul class="choix"><li><b>Circuits</b>Six, de la métropole à la jungle.</li><li><b>Adversaires</b>De 0 à 23, sur quatre niveaux.</li><li><b>Tours</b>1, 2, 3 ou 5.</li><li><b>À deux</b>En écran partagé.</li><li><b>Cadeaux</b>Avec ou sans.</li><li><b>Aide</b>La trajectoire idéale peut s'afficher sur la route.</li></ul>
+<ul class="choix"><li><b>Circuits</b>Huit, de la métropole à la grotte de lave.</li><li><b>Adversaires</b>De 0 à 23, sur quatre niveaux.</li><li><b>Tours</b>1, 2, 3 ou 5.</li><li><b>À deux</b>En écran partagé.</li><li><b>Cadeaux</b>Avec ou sans.</li><li><b>Aide</b>La trajectoire idéale peut s'afficher sur la route.</li></ul>
 </section>
 <section id="commandes"><h2>Les commandes</h2><div class="table"><table><thead><tr><th scope="col">Action</th><th scope="col">Manette</th><th scope="col">Clavier</th></tr></thead><tbody><tr><th scope=row>Accélérer</th><td>RT</td><td>Z ou ↑</td></tr><tr><th scope=row>Freiner</th><td>LT</td><td>S ou ↓</td></tr><tr><th scope=row>Diriger</th><td>Stick gauche</td><td>Q D ou ← →</td></tr><tr><th scope=row>Frein à main</th><td>A</td><td>Espace</td></tr><tr><th scope=row>Arme avant</th><td>B</td><td>F</td></tr><tr><th scope=row>Arme arrière</th><td>LB</td><td>G</td></tr><tr><th scope=row>Utiliser le cadeau</th><td>X</td><td>E</td></tr><tr><th scope=row>Changer de vue</th><td>Y</td><td>C</td></tr><tr><th scope=row>Se remettre en piste</th><td>Select</td><td>R</td></tr><tr><th scope=row>Pause</th><td>Start</td><td>Échap ou P</td></tr></tbody></table></div></section>
 </main>
