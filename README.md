@@ -1,17 +1,15 @@
-# Turbo GP : le guide du jeu
+# Ring Tournament : Édition 216, le guide du jeu
 
 **[Ouvrir le guide avec les vidéos](https://harrysonf0rd.github.io/turbo-gp-guide/)**
 
-> L'anneau devait sauver tout le monde. Il a sauvé ceux qui l'ont payé.
-
-Turbo GP est un jeu de course armée en 3D, en cours de développement sur PC : 9 engins, 20 attaques, sept régions.
+Ring Tournament est un jeu de course armée en 3D, en cours de développement sur PC : 9 engins, 20 attaques, sept régions.
 
 ## Les engins
 
 | | |
 |---|---|
 | <img src="photos/volt_sillage_avant.jpg" width="420" alt="Abyssane Sillage"> | **Abyssane Sillage** (Mer)<br>Deux tunnels d'air la traversent du museau à la poupe, bordés de néon bleu. L'air passe dedans au lieu de la freiner : c'est la plus fine des voitures. |
-| <img src="photos/volt_rapace_avant.jpg" width="420" alt="Fougeral Rapace"> | **Fougeral Rapace** (Agilité)<br>Rouge sang, ailes tendues, double aileron. Elle harcèle, se glisse dans un trou de souris et repart avant la riposte. |
+| <img src="photos/volt_rapace_avant.jpg" width="420" alt="Fougeral Rapace"> | **Fougeral Rapace** (Agilité)<br>Rouge sang, ailes tendues, double aileron. Elle colle, tire et repart avant la riposte. |
 | <img src="photos/volt_hyper_avant.jpg" width="420" alt="Solvarre Hyper"> | **Solvarre Hyper** (Agilité)<br>Nez plongeant, ligne de feux d'un bord à l'autre, tout pour la vitesse. Elle préfère ne pas être touchée. |
 | <img src="photos/arc_fauve_avant.jpg" width="420" alt="Arc Fauve"> | **Arc Fauve** (Agilité)<br>300 kg et un moteur qui hurle à 12 000 tours. Le plus petit bouclier du plateau, mais il revient très vite. |
 | <img src="photos/volt_gt_avant.jpg" width="420" alt="Cairnac GT"> | **Cairnac GT** (Force)<br>Large, basse, solide. Elle porte les missiles et encaisse assez pour choisir son moment. |
@@ -72,18 +70,27 @@ Pression et son : les trois attaques réservées à la Sillage.
 
 ## La campagne
 
-1. **La route, avec Kael** (rejoindre héliade) : Deux vieilles voitures à l'essence, moteur bridé, et la tempête jusqu'au dôme. Kael vous met au défi d'arriver avant lui, et vous apprend à vous battre en chemin.
-2. **Première course** (finir dans les dix) : Le quartier des maisons, seize pilotes. Les autres sont des vedettes. Vous partez dernier, sans sponsor, et l'antenne n'a même pas votre nom.
-3. **Sous contrat** (rendre deux services sur trois) : Le quartier des citernes. Dunaé vous confie des services en pleine course : passer le pilote de Vanta, livrer une cuve sans la casser, tenir son rang. Le prestige se gagne là.
+1. **La course du ticket** (objectif : gagner, vous ou Kael) : 24 épaves sur une piste de terre pleine de virages, et vous partez dernier. Ni cadeaux, ni armes : rien que la conduite. La trajectoire idéale est dessinée au sol.
+2. **La route du dôme** (le premier arrivé pilotera) : Un trajet à deux, au départ d'un centre commercial abandonné. On y apprend à ramasser les cadeaux et à tirer.
+3. **La course de lancement** (objectif : se faire remarquer) : L'ouverture du tournoi. Votre moteur est bridé, les favoris s'envolent, et la place ne compte pas : il faut plaire aux sponsors, dans les loges.
+4. **Le tournoi** (ville, région, nation, anneau) : Des qualifications à courir dans l'ordre de votre choix pour gagner des jetons, puis les grandes courses, bien plus serrées. La ville et la région sont jouables.
+5. **Contrat Dunaé, à Héliade** (objectif : finir dans les quinze) : Votre premier sponsor demande des services pendant la course : passer un pilote précis, traverser le quartier sans gros choc. Ils rapportent du prestige.
+6. **Contrat Halden, à Boréale** (objectif : finir dans les dix) : En Glide sur la glace. En plus : passer le radar à 140 km/h et coller Siv Arnholt huit secondes.
+7. **Contrat Korva, à Pélagie** (objectif : finir dans les dix) : En Sillage, de la ville au tunnel sous la mer. En plus : tenir sa place et livrer des caisses intactes.
+8. **Contrat Helix, à Canopée** (objectif : finir dans les dix) : En Rapace dans la jungle. En plus : protéger des pièges en verre et suivre Maëv Sorrel.
+9. **Quatre parties** (une par joueur, ou une par envie) : Chaque partie garde son pilote, ses courses, son prestige et son garage. On peut en effacer une, après confirmation.
+10. **Votre garage** (presque vide au début) : Une lampe, une bâche et une voiture en ruine. Pneus, moteur, peintures et armes arrivent au fil des courses.
+11. **Le carnet et les archives** (ils se remplissent en jouant) : Un carnet de souvenirs avec ses croquis, et des fiches sur les gens et le monde, complétées à chaque épreuve.
+12. **L'arbre de compétences** (24 compétences, quatre branches) : Le prestige gagné s'y dépense : pilotage, armes, défense, mécanique. Certains stades ne s'ouvrent qu'en avançant dans la campagne.
 
 ## Les régions
 
-- **La métropole, Nova-Centrale** (la vitrine) : Une mégapole de nuit, sous la pluie. Métro aérien, voitures volantes, tunnel à néons creusé sous les rues, et un mur de 140 mètres tout autour.
-- **Le désert, Héliade** (la lumière de trop) : C'est ici que les panneaux de l'anneau renvoient la lumière dont les autres ne veulent pas. Dehors, un couchant sans fin, dans une tempête de poussière. Le sable freine les engins.
-- **La glace, Boréale** (l'ombre froide) : Une mer gelée, gardée dans l'ombre pour refroidir la planète. Le soleil y reste au ras de l'horizon, sous les aurores : glace noire fissurée, puis un blizzard qui avale les balises rouges.
-- **La mer, Pélagie** (l'océan malade) : On y descend par un tunnel de verre, au milieu des poissons. L'océan absorbe la pollution du monde entier.
-- **La montagne, Haute-Cime** (l'extraction) : Des pics taillés en gradins par les carrières. La route grimpe, traverse des galeries et plonge vers un dôme immense.
-- **Le souterrain, Basalte** (le feu) : Une grotte de basalte et de cristaux au-dessus d'un lac de lave. La chaleur de la Terre y fond le minerai.
-- **La jungle, Canopée** (la marge) : Une forêt géante, à la faune et à la flore dangereuses. C'est la dernière forêt vivante : au-delà, l'air toxique a tué les arbres.
+- **La métropole, Nova-Centrale** (ça accroche, on fonce, adhérence 100 %) : Longues lignes droites entre les tours, tunnel à néons qui plonge sous les rues, pont au-dessus de la baie. Le meilleur terrain pour la vitesse de pointe.
+- **Le désert, Héliade** (ça patine, adhérence 80 %) : Le sable freine tout seul et les roues patinent à l'accélération. Hors dôme, la tempête réduit la vue. Dedans, des avenues bordées d'immeubles, où deux circuits se courent entièrement en ville.
+- **La glace, Boréale** (ça glisse longtemps, adhérence 56 %) : La route la plus glissante du jeu : verglas, neige tassée, et un blizzard qui cache les virages.
+- **La mer, Pélagie** (ça tient, ça descend, adhérence 84 %) : Un tunnel de verre plonge au milieu des poissons, puis traverse une ville sous-marine de part en part.
+- **La montagne, Haute-Cime** (ça grimpe, adhérence 72 %) : Des lacets, des galeries, de la neige tassée. La montée vide le réservoir, la descente en rend une partie si vous levez le pied.
+- **Le souterrain, Basalte** (ça accroche dans le noir, adhérence 86 %) : Une grotte au-dessus d'un lac de lave. Le basalte accroche presque comme en ville, sauf là où la cendre s'est déposée.
+- **La jungle, Canopée** (ça secoue, adhérence 74 %) : Terre rouge, racines et mousse : la caisse saute et l'adhérence lâche par à-coups. Une piste étroite entre les arbres, puis une ville derrière sa muraille.
 
 Images, vidéos et textes tirés du jeu. Tous droits réservés.

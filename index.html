@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Turbo GP : le guide du jeu</title>
-<meta name="description" content="Course armée dans un monde sauvé en apparence : l'univers, les neuf engins et les dix-sept attaques de Turbo GP, en vidéo.">
+<title>Ring Tournament : le guide du jeu</title>
+<meta name="description" content="Course armée en 3D sur PC : comment on roule, comment on se bat, les neuf engins et les vingt attaques de Ring Tournament.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Turbo GP : le guide du jeu">
-<meta property="og:description" content="L'univers, les neuf engins et les dix-sept attaques, avec des extraits en jeu.">
+<meta property="og:title" content="Ring Tournament : le guide du jeu">
+<meta property="og:description" content="Conduite, combat, neuf engins et vingt attaques, avec des extraits en jeu.">
 <meta property="og:url" content="https://harrysonf0rd.github.io/turbo-gp-guide/">
 <meta property="og:image" content="https://harrysonf0rd.github.io/turbo-gp-guide/photos/volt_rapace_avant.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -43,13 +43,12 @@ header small{color:var(--doux);font-size:1rem}
 .coin{clip-path:polygon(22px 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%,0 22px)}
 .recit{display:grid;grid-template-columns:1fr 1fr;gap:12px 56px;margin-top:20px}
 .recit h3{font-size:1.5rem;margin-top:.6em}
-.cycle{list-style:none;counter-reset:n;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
-.cycle li{counter-increment:n;background:var(--panneau);padding:18px 18px 20px;line-height:1.4;border-top:3px solid var(--violet)}
-.cycle li:last-child{border-color:var(--rouge)}
-.cycle li::before{content:counter(n);display:block;font:italic 800 1.8rem var(--titre);color:var(--violet)}
-.cycle li:last-child::before{color:var(--rouge)}
-.dehors{font:italic 700 clamp(1.6rem,3.6vw,2.6rem)/1.15 var(--titre);max-width:26ch;margin:56px 0 0}
-.dehors b{color:var(--rouge);font-weight:inherit}
+.titre{margin-top:56px}
+.conseil{color:var(--doux);font-size:.97rem}.conseil b{font-family:var(--titre);font-style:italic;color:var(--feu);margin-right:.3em}
+.tenue{color:var(--doux);margin-top:1em}.tenue b{color:var(--texte);font:italic 700 1.35rem var(--titre)}
+.tenue i{display:block;height:5px;margin-top:6px;background:linear-gradient(90deg,var(--bleu) var(--v),var(--trait) 0)}
+.choix{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 48px}
+.choix li{padding:12px 0;border-top:1px solid var(--trait)}.choix b{display:block;font:italic 700 1.25rem var(--titre)}
 .region{display:grid;grid-template-columns:3fr 2fr;gap:40px;align-items:center;margin-top:56px}
 .region:nth-of-type(even) .media{order:2}
 .region .media{overflow:hidden;display:grid;gap:12px}
@@ -90,81 +89,120 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 </head>
 <body>
 <header><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/hero.jpg" aria-label="Extraits de course"><source src="videos/hero.mp4" type="video/mp4"></video><div>
-<h1>Turbo GP</h1>
-<p>L'anneau devait sauver tout le monde.<br>Il a sauvé ceux qui l'ont payé.</p>
+<h1>Ring Tournament<br><span style="font-size:.42em;letter-spacing:.12em">Édition 216</span></h1>
+<p>De la course à pleine vitesse, avec une arme à l'avant et une à l'arrière.</p>
 <small>Course armée sur PC, en cours de développement. Toutes les images sont tirées du jeu.</small>
 </div></header>
-<nav aria-label="Sommaire"><div><a href="#univers">L'univers</a><a href="#campagne">La campagne</a><a href="#regions">Les régions</a><a href="#engins">Les engins</a><a href="#attaques">Les attaques</a><a href="#course">La course</a><a href="#commandes">Les commandes</a></div></nav>
+<nav aria-label="Sommaire"><div><a href="#jouer">En course</a><a href="#campagne">La campagne</a><a href="#regions">Les régions</a><a href="#engins">Les engins</a><a href="#attaques">Les attaques</a><a href="#reglages">Écran et réglages</a><a href="#commandes">Les commandes</a></div></nav>
 <main>
-<section id="univers">
-<h2>Un monde sauvé, en apparence</h2>
-<div class="recit">
-<div><h3>L'anneau</h3><p>La Terre étouffait. L'humanité a bâti un anneau autour de la planète, à 600 km d'altitude : une batterie géante, où des masses lancées dans le vide stockent l'énergie du soleil. Un immense câble le relie à chaque grande ville.</p></div>
-<div><h3>Les rideaux</h3><p>La chaleur est retombée, mais personne n'a nettoyé l'air. Dehors, il est presque irrespirable. L'énergie de l'anneau sert donc à tenir des rideaux de graviton : une fine pellicule d'air écrasé, derrière laquelle on respire encore.</p></div>
-<div><h3>Les maisons</h3><p>Les entreprises qui ont payé l'anneau décident de qui est protégé. Elles n'ont pas inventé ce monde. Elles ont cru le sauver, puis elles se sont enrichies.</p></div>
-<div><h3>La course</h3><p>Chaque année, le Turbo GP fête l'allumage de l'anneau. Le tracé passe d'une région à l'autre, donc à travers les rideaux. Pour un pilote du dehors, la victoire vaut une vie : le droit de s'installer en ville avec les siens.</p></div>
+<section id="jouer"><h2>En course</h2>
+<p>Jusqu'à 24 engins sur la piste. Le premier sur la ligne gagne, mais il faut y arriver entier.</p>
+<div class="regles">
+<div><h3>Glisser</h3><p>Tenez le frein à main en tournant : l'arrière part. Plus la glisse dure, plus le mini-turbo est fort en sortie. Il a trois paliers : 0,8, 1,8 et 3 secondes.</p></div>
+<div><h3>Attaquer</h3><p>Chaque engin porte deux armes. Celle de l'avant vise les pilotes devant vous, celle de l'arrière gêne ceux qui vous suivent. Les charges reviennent avec le temps.</p></div>
+<div><h3>Encaisser</h3><p>Le bouclier prend les coups en premier. Restez quelques secondes sans être touché et il se recharge. Sans lui, la carrosserie part en morceaux, les pneus crèvent et le moteur faiblit.</p></div>
+<div><h3>Repartir</h3><p>Un engin détruit réapparaît sur la piste au bout de quelques secondes. Vous perdez des places, pas la course.</p></div>
+<div><h3>S'arrêter au stand</h3><p>Le plein d'abord, la réparation ensuite. À vous de choisir le bon tour. Dans la voie des stands et juste après, plus personne ne peut tirer.</p></div>
+<div><h3>Gérer son énergie</h3><p>À sec, l'engin n'a plus que 30 % de sa puissance. Les montées vident le réservoir. En descente, lever le pied en récupère un peu.</p></div>
 </div>
-<p class="dehors">Derrière un rideau, on vit environ 90 ans. Dehors, environ <b>40</b>. Neuf personnes sur dix vivent dehors.</p>
-<ol class="cycle"><li>L'air est mauvais, il faut des rideaux pour vivre.</li><li>Les rideaux demandent toujours plus à l'anneau.</li><li>L'anneau s'use, et l'entretenir fait tourner les usines à plein.</li><li>Les usines salissent encore l'air.</li><li>On ne peut plus arrêter : tout couper serait un arrêt de mort.</li></ol>
+<h3 class="titre">Les cadeaux à ramasser</h3>
+<p>Ils sont posés en travers de la piste. On n'en porte qu'un à la fois. Les trois premiers sont partout, chaque région y ajoute le sien.</p>
+<div class="regles">
+<div><h3>Turbo</h3><p>Une poussée immédiate, pour doubler ou pour fuir. C'est le plus fréquent.</p></div>
+<div><h3>Bouclier total</h3><p>Pendant six secondes, rien ne vous atteint.</p></div>
+<div><h3>Traînée mortelle</h3><p>Pendant huit secondes, votre traînée de lumière détruit ceux qui la touchent.</p></div>
+<div><h3>Mur de poussière</h3><p>À Héliade. Un nuage barre la route derrière vous : on n'y voit rien et il freine ceux qui le traversent.</p></div>
+<div><h3>Verglas</h3><p>À Boréale. Une nappe gelée derrière vous. Qui roule dessus perd son adhérence et chasse de l'arrière.</p></div>
+<div><h3>Sève</h3><p>À Canopée. Elle répare la carrosserie et rend tout le bouclier.</p></div>
+<div><h3>Lame d'eau</h3><p>À Pélagie. Elle part devant vous, plus vite que les voitures, et les chasse sur le côté.</p></div>
+</div>
 </section>
 <section id="campagne"><h2>La campagne</h2>
-<p>Vous arrivez du dehors, et personne ne vous attend. Les dialogues se jouent sur la grille et à la radio, en pleine course. Chaque épreuve réussie ouvre la suivante.</p>
+<p>Quatorze épreuves pour l'instant, avec des dialogues sur la grille et à la radio. Vous démarrez tout en bas, avec une épave. Une course finie, la suivante du tournoi vous attend. L'histoire, vous la découvrirez en jouant. Parti à contresens ? Un bandeau vous prévient, puis vous êtes remis en piste.</p>
 <div class="grille">
-<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_route.jpg" alt="La route, avec Kael">
-<h4>1. La route, avec Kael</h4><p class="but">Rejoindre Héliade</p><p>Deux vieilles voitures à l'essence, moteur bridé, et la tempête jusqu'au dôme. Kael vous met au défi d'arriver avant lui, et vous apprend à vous battre en chemin.</p></article>
-<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_course.jpg" alt="Première course">
-<h4>2. Première course</h4><p class="but">Finir dans les dix</p><p>Le quartier des maisons, seize pilotes. Les autres sont des vedettes. Vous partez dernier, sans sponsor, et l'antenne n'a même pas votre nom.</p></article>
-<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_contrat.jpg" alt="Sous contrat">
-<h4>3. Sous contrat</h4><p class="but">Rendre deux services sur trois</p><p>Le quartier des citernes. Dunaé vous confie des services en pleine course : passer le pilote de Vanta, livrer une cuve sans la casser, tenir son rang. Le prestige se gagne là.</p></article></div>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_ticket.jpg" alt="La course du ticket">
+<h4>La course du ticket</h4><p class="but">Objectif : gagner, vous ou Kael</p><p>24 épaves sur une piste de terre pleine de virages, et vous partez dernier. Ni cadeaux, ni armes : rien que la conduite. La trajectoire idéale est dessinée au sol.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_route.jpg" alt="La route du dôme">
+<h4>La route du dôme</h4><p class="but">Le premier arrivé pilotera</p><p>Un trajet à deux, au départ d'un centre commercial abandonné. On y apprend à ramasser les cadeaux et à tirer.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_course.jpg" alt="La course de lancement">
+<h4>La course de lancement</h4><p class="but">Objectif : se faire remarquer</p><p>L'ouverture du tournoi. Votre moteur est bridé, les favoris s'envolent, et la place ne compte pas : il faut plaire aux sponsors, dans les loges.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_tournoi.jpg" alt="Le tournoi">
+<h4>Le tournoi</h4><p class="but">Ville, région, nation, anneau</p><p>Des qualifications à courir dans l'ordre de votre choix pour gagner des jetons, puis les grandes courses, bien plus serrées. La ville et la région sont jouables.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_contrat.jpg" alt="Contrat Dunaé, à Héliade">
+<h4>Contrat Dunaé, à Héliade</h4><p class="but">Objectif : finir dans les quinze</p><p>Votre premier sponsor demande des services pendant la course : passer un pilote précis, traverser le quartier sans gros choc. Ils rapportent du prestige.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_halden.jpg" alt="Contrat Halden, à Boréale">
+<h4>Contrat Halden, à Boréale</h4><p class="but">Objectif : finir dans les dix</p><p>En Glide sur la glace. En plus : passer le radar à 140 km/h et coller Siv Arnholt huit secondes.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_korva.jpg" alt="Contrat Korva, à Pélagie">
+<h4>Contrat Korva, à Pélagie</h4><p class="but">Objectif : finir dans les dix</p><p>En Sillage, de la ville au tunnel sous la mer. En plus : tenir sa place et livrer des caisses intactes.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_helix.jpg" alt="Contrat Helix, à Canopée">
+<h4>Contrat Helix, à Canopée</h4><p class="but">Objectif : finir dans les dix</p><p>En Rapace dans la jungle. En plus : protéger des pièges en verre et suivre Maëv Sorrel.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_parties.jpg" alt="Quatre parties">
+<h4>Quatre parties</h4><p class="but">Une par joueur, ou une par envie</p><p>Chaque partie garde son pilote, ses courses, son prestige et son garage. On peut en effacer une, après confirmation.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_garage.jpg" alt="Votre garage">
+<h4>Votre garage</h4><p class="but">Presque vide au début</p><p>Une lampe, une bâche et une voiture en ruine. Pneus, moteur, peintures et armes arrivent au fil des courses.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_carnet.jpg" alt="Le carnet et les archives">
+<h4>Le carnet et les archives</h4><p class="but">Ils se remplissent en jouant</p><p>Un carnet de souvenirs avec ses croquis, et des fiches sur les gens et le monde, complétées à chaque épreuve.</p></article>
+<article class="arme chapitre"><img loading="lazy" width="1920" height="1080" src="photos/campagne_arbre.jpg" alt="L&#x27;arbre de compétences">
+<h4>L'arbre de compétences</h4><p class="but">24 compétences, quatre branches</p><p>Le prestige gagné s'y dépense : pilotage, armes, défense, mécanique. Certains stades ne s'ouvrent qu'en avançant dans la campagne.</p></article></div>
 <div class="visages">
-<figure><img loading="lazy" width="640" height="800" src="photos/portrait_ami.jpg" alt="Portrait dessiné : Kael"><figcaption><b>Kael</b>Mécanicien du dehors. Il a une place pour deux, et il vous la laisse.</figcaption></figure>
-<figure><img loading="lazy" width="640" height="800" src="photos/portrait_toi.jpg" alt="Portrait dessiné : Vous"><figcaption><b>Vous</b>Le numéro seize. Un casque rafistolé qui siffle, et aucun nom à l'antenne.</figcaption></figure>
-<figure><img loading="lazy" width="640" height="800" src="photos/portrait_oriane.jpg" alt="Portrait dessiné : Oriane Keld"><figcaption><b>Oriane Keld</b>En tête de grille, pour Vanta Energy. Elle a tout de suite entendu votre casque.</figcaption></figure>
-<figure><img loading="lazy" width="640" height="800" src="photos/portrait_bram.jpg" alt="Portrait dessiné : Bram Dask"><figcaption><b>Bram Dask</b>Pilote de Kurogane Heavy. Lui et Oriane comptent trente et une victoires.</figcaption></figure>
-<figure><img loading="lazy" width="640" height="800" src="photos/portrait_dunae.jpg" alt="Portrait dessiné : Dunaé"><figcaption><b>Dunaé</b>Patronne des citernes. Vanta lui coupe l'eau, elle cherche un pilote.</figcaption></figure></div>
+<figure><img loading="lazy" width="640" height="800" src="photos/portrait_toi.jpg" alt="Portrait dessiné : Vous"><figcaption><b>Vous</b>Numéro seize, dernière ligne.</figcaption></figure>
+<figure><img loading="lazy" width="640" height="800" src="photos/portrait_ami.jpg" alt="Portrait dessiné : Kael"><figcaption><b>Kael</b>Votre mécano. Il vous guide à la radio.</figcaption></figure>
+<figure><img loading="lazy" width="640" height="800" src="photos/portrait_oriane.jpg" alt="Portrait dessiné : Oriane Keld"><figcaption><b>Oriane Keld</b>La pilote à battre.</figcaption></figure>
+<figure><img loading="lazy" width="640" height="800" src="photos/portrait_bram.jpg" alt="Portrait dessiné : Bram Dask"><figcaption><b>Bram Dask</b>L'autre favori de la grille.</figcaption></figure>
+<figure><img loading="lazy" width="640" height="800" src="photos/portrait_dunae.jpg" alt="Portrait dessiné : Dunaé"><figcaption><b>Dunaé</b>Votre premier sponsor.</figcaption></figure>
+<figure><img loading="lazy" width="640" height="800" src="photos/portrait_edda.jpg" alt="Portrait dessiné : Edda Lorn"><figcaption><b>Edda Lorn</b>Halden. Elle mesure tout.</figcaption></figure>
+<figure><img loading="lazy" width="640" height="800" src="photos/portrait_nelo.jpg" alt="Portrait dessiné : Nelo Baras"><figcaption><b>Nelo Baras</b>Korva. Il livre, et il veut que ça se voie.</figcaption></figure>
+<figure><img loading="lazy" width="640" height="800" src="photos/portrait_iris.jpg" alt="Portrait dessiné : Iris Calvane"><figcaption><b>Iris Calvane</b>Helix. Elle surveille la forêt.</figcaption></figure></div>
 </section>
-<section id="regions"><h2>Sept régions, deux côtés du rideau</h2>
+<section id="regions"><h2>Sept régions, sept façons de rouler</h2><p>Le sol change votre adhérence, donc vos freinages et vos trajectoires. La référence, 100 %, est la route de la métropole.</p>
 <article class="region" id="ville">
 <div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_ville.jpg" aria-label="Extrait en jeu : La métropole"><source src="videos/region_ville.mp4" type="video/mp4"></video></div>
-<div class="texte"><p class="devise">La vitrine</p><h3>La métropole <span>Nova-Centrale</span></h3>
-<p>Une mégapole de nuit, sous la pluie. Métro aérien, voitures volantes, tunnel à néons creusé sous les rues, et un mur de 140 mètres tout autour.</p>
-<dl><dt>Dedans</dt><dd>On naît, on étudie et on meurt sans jamais sortir. On croit que l'air est le même partout, puisque les écrans le montrent.</dd><dt>Dehors</dt><dd>La Ceinture : des millions de personnes contre le mur, là où la ville souffle l'air sale de ses filtres.</dd></dl></div>
+<div class="texte"><p class="devise">Ça accroche, on fonce</p><h3>La métropole <span>Nova-Centrale</span></h3>
+<p>Longues lignes droites entre les tours, tunnel à néons qui plonge sous les rues, pont au-dessus de la baie. Le meilleur terrain pour la vitesse de pointe.</p>
+<p class="conseil"><b>Conseil</b> Peu de virages lents : gardez vos charges pour les bouts droits, la cible y reste dans l'axe.</p>
+<p class="tenue">Adhérence <b>100 %</b><i style="--v:100%"></i></p></div>
 </article>
 <article class="region" id="desert">
 <div class="media"><img loading="lazy" width="1920" height="1080" src="photos/region_desert_1.jpg" alt="La ligne de départ, dans la tempête"><img loading="lazy" width="1920" height="1080" src="photos/region_desert_2.jpg" alt="Héliade, sous le dôme"></div>
-<div class="texte"><p class="devise">La lumière de trop</p><h3>Le désert <span>Héliade</span></h3>
-<p>C'est ici que les panneaux de l'anneau renvoient la lumière dont les autres ne veulent pas. Dehors, un couchant sans fin, dans une tempête de poussière. Le sable freine les engins.</p>
-<dl><dt>Dedans</dt><dd>Un dôme miroir, invisible tant qu'on ne l'a pas traversé : le passe du pilote y ouvre une brèche. Dedans, l'air est calme, la tempête glisse sur la paroi, et la ville est si grande que chaque course a son quartier.</dd><dt>Dehors</dt><dd>Les verriers dorment enterrés le jour et polissent, la nuit, les miroirs qui fondent le sable.</dd></dl></div>
+<div class="texte"><p class="devise">Ça patine</p><h3>Le désert <span>Héliade</span></h3>
+<p>Le sable freine tout seul et les roues patinent à l'accélération. Hors dôme, la tempête réduit la vue. Dedans, des avenues bordées d'immeubles, où deux circuits se courent entièrement en ville.</p>
+<p class="conseil"><b>Conseil</b> Remettez les gaz en douceur en sortie de virage, et profitez de la ville pour doubler.</p>
+<p class="tenue">Adhérence <b>80 %</b><i style="--v:80%"></i></p></div>
 </article>
 <article class="region" id="glace">
 <div class="media"><img loading="lazy" width="1920" height="1080" src="photos/region_glace_1.jpg" alt="La ligne de départ, à l&#x27;aube polaire"><img loading="lazy" width="1920" height="1080" src="photos/region_glace_2.jpg" alt="Boréale, sous les plaques noires"></div>
-<div class="texte"><p class="devise">L'ombre froide</p><h3>La glace <span>Boréale</span></h3>
-<p>Une mer gelée, gardée dans l'ombre pour refroidir la planète. Le soleil y reste au ras de l'horizon, sous les aurores : glace noire fissurée, puis un blizzard qui avale les balises rouges.</p>
-<dl><dt>Dedans</dt><dd>Un dôme de plaques noires qui boivent la chaleur : climat tropical, bains, serres, et la nuit presque toute la journée.</dd><dt>Dehors</dt><dd>Les givreurs récoltent l'azote de l'air dans des ateliers sans chauffage.</dd></dl></div>
+<div class="texte"><p class="devise">Ça glisse longtemps</p><h3>La glace <span>Boréale</span></h3>
+<p>La route la plus glissante du jeu : verglas, neige tassée, et un blizzard qui cache les virages.</p>
+<p class="conseil"><b>Conseil</b> Freinez bien plus tôt que d'habitude. Une nappe d'huile ou un mur de vapeur y font des ravages.</p>
+<p class="tenue">Adhérence <b>56 %</b><i style="--v:56%"></i></p></div>
 </article>
 <article class="region" id="mer">
 <div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_mer.jpg" aria-label="Extrait en jeu : La mer"><source src="videos/region_mer.mp4" type="video/mp4"></video></div>
-<div class="texte"><p class="devise">L'océan malade</p><h3>La mer <span>Pélagie</span></h3>
-<p>On y descend par un tunnel de verre, au milieu des poissons. L'océan absorbe la pollution du monde entier.</p>
-<dl><dt>Dedans</dt><dd>Une ville aussi grande que la métropole, sous un dôme de 2,5 km. C'est la plus sûre, et la plus chère.</dd><dt>Dehors</dt><dd>Les barges, des villes flottantes à la surface, dans les vents sales du large.</dd></dl></div>
+<div class="texte"><p class="devise">Ça tient, ça descend</p><h3>La mer <span>Pélagie</span></h3>
+<p>Un tunnel de verre plonge au milieu des poissons, puis traverse une ville sous-marine de part en part.</p>
+<p class="conseil"><b>Conseil</b> Dans le tunnel, personne ne peut s'écarter : c'est l'endroit pour une salve, ou pour lâcher une mine.</p>
+<p class="tenue">Adhérence <b>84 %</b><i style="--v:84%"></i></p></div>
 </article>
 <article class="region" id="montagne">
 <div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_montagne.jpg" aria-label="Extrait en jeu : La montagne"><source src="videos/region_montagne.mp4" type="video/mp4"></video></div>
-<div class="texte"><p class="devise">L'extraction</p><h3>La montagne <span>Haute-Cime</span></h3>
-<p>Des pics taillés en gradins par les carrières. La route grimpe, traverse des galeries et plonge vers un dôme immense.</p>
-<dl><dt>Dedans</dt><dd>La plus belle vue du monde, derrière un verre que l'on lave chaque nuit de sa poussière.</dd><dt>Dehors</dt><dd>Les carriers vivent dans les galeries abandonnées. Ils connaissent la montagne mieux que leurs chefs.</dd></dl></div>
+<div class="texte"><p class="devise">Ça grimpe</p><h3>La montagne <span>Haute-Cime</span></h3>
+<p>Des lacets, des galeries, de la neige tassée. La montée vide le réservoir, la descente en rend une partie si vous levez le pied.</p>
+<p class="conseil"><b>Conseil</b> Faites glisser l'arrière dans les épingles, et gardez de l'énergie pour le haut.</p>
+<p class="tenue">Adhérence <b>72 %</b><i style="--v:72%"></i></p></div>
 </article>
 <article class="region" id="souterrain">
 <div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_souterrain.jpg" aria-label="Extrait en jeu : Le souterrain"><source src="videos/region_souterrain.mp4" type="video/mp4"></video></div>
-<div class="texte"><p class="devise">Le feu</p><h3>Le souterrain <span>Basalte</span></h3>
-<p>Une grotte de basalte et de cristaux au-dessus d'un lac de lave. La chaleur de la Terre y fond le minerai.</p>
-<dl><dt>Dedans</dt><dd>Un dôme de verre à l'air frais, pour les maîtres de fonderie.</dd><dt>Dehors</dt><dd>Une seconde ville, pendue à la voûte, là où montent la chaleur et les fumées. Le ciel de Basalte, c'est le plancher des ouvriers.</dd></dl></div>
+<div class="texte"><p class="devise">Ça accroche dans le noir</p><h3>Le souterrain <span>Basalte</span></h3>
+<p>Une grotte au-dessus d'un lac de lave. Le basalte accroche presque comme en ville, sauf là où la cendre s'est déposée.</p>
+<p class="conseil"><b>Conseil</b> On peut y rouler vite, à condition de connaître le tracé : la vue est courte.</p>
+<p class="tenue">Adhérence <b>86 %</b><i style="--v:86%"></i></p></div>
 </article>
 <article class="region" id="jungle">
 <div class="media"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/region_jungle.jpg" aria-label="Extrait en jeu : La jungle"><source src="videos/region_jungle.mp4" type="video/mp4"></video></div>
-<div class="texte"><p class="devise">La marge</p><h3>La jungle <span>Canopée</span></h3>
-<p>Une forêt géante, à la faune et à la flore dangereuses. C'est la dernière forêt vivante : au-delà, l'air toxique a tué les arbres.</p>
-<dl><dt>Dedans</dt><dd>Une ville à ciel ouvert derrière une immense muraille. La seule qui n'a pas besoin de rideau pour respirer.</dd><dt>Dehors</dt><dd>Les lisières, des villages sans réseau où l'on vit plus vieux qu'ailleurs. Ce chiffre n'est jamais publié.</dd></dl></div>
+<div class="texte"><p class="devise">Ça secoue</p><h3>La jungle <span>Canopée</span></h3>
+<p>Terre rouge, racines et mousse : la caisse saute et l'adhérence lâche par à-coups. Une piste étroite entre les arbres, puis une ville derrière sa muraille.</p>
+<p class="conseil"><b>Conseil</b> Évitez les coups de volant sur les bosses. Les engins lourds y sont plus stables.</p>
+<p class="tenue">Adhérence <b>74 %</b><i style="--v:74%"></i></p></div>
 </article></section>
 <section id="engins"><h2>Neuf engins</h2><p>Chaque engin a un style, et le style décide des armes qu'il peut monter : une à l'avant pour attaquer, une à l'arrière pour se défendre. Couleur, néons, armes et énergie se choisissent au garage.</p>
 <article class="engin" id="volt_sillage">
@@ -180,7 +218,7 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <article class="engin" id="volt_rapace">
 <a class="grande" href="photos/volt_rapace_avant.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_rapace_avant.jpg" alt="Fougeral Rapace, vue de trois quarts avant"></a>
 <div class="texte"><p class="devise">La prédatrice</p><h3>Fougeral Rapace <span>Agilité</span></h3>
-<p>Rouge sang, ailes tendues, double aileron. Elle harcèle, se glisse dans un trou de souris et repart avant la riposte.</p>
+<p>Rouge sang, ailes tendues, double aileron. Elle colle, tire et repart avant la riposte.</p>
 <p class="marque"><img src="marques/fougeral.svg" width="44" height="44" alt="">Fougeral, Canopée</p>
 <ul class="fiche"><li><b>1300</b> kg</li><li><b>90</b> points de bouclier<i style="--v:67%"></i></li><li>recharge après <b>4,5</b> s sans coup</li></ul></div>
 <div class="bande"><a href="photos/volt_rapace_arriere.jpg"><img loading="lazy" width="1920" height="1080" src="photos/volt_rapace_arriere.jpg" alt="Fougeral Rapace, vue arrière"></a>
@@ -257,7 +295,7 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <a href="photos/glide_hover_profil.jpg"><img loading="lazy" width="1920" height="1080" src="photos/glide_hover_profil.jpg" alt="Glide, de profil"></a>
 <video muted loop playsinline preload="none" width="1280" height="720" poster="videos/engin_glide_hover.jpg" aria-label="Glide en course"><source src="videos/engin_glide_hover.mp4" type="video/mp4"></video></div>
 </article></section>
-<section id="attaques"><h2>Dix-sept attaques</h2><p>Chaque arme est rangée dans la carrosserie. Une trappe s'ouvre, elle sort, vise, tire et se replie. Les charges reviennent avec le temps.</p><section class="style" id="style-agilité"><h3>Agilité</h3><p>Rapides et de contact, pour se faufiler et harceler. <span class="qui">Fougeral Rapace, Solvarre Hyper, Arc Fauve</span></p><div class="grille">
+<section id="attaques"><h2>Vingt attaques</h2><p>Une à l'avant, une à l'arrière, à choisir selon le style de l'engin. Chaque arme sort de la carrosserie, vise, tire et se replie.</p><section class="style" id="style-agilité"><h3>Agilité</h3><p>Rapides et de contact, pour se faufiler et harceler. <span class="qui">Fougeral Rapace, Solvarre Hyper, Arc Fauve</span></p><div class="grille">
 <article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_needles.jpg" aria-label="Canons à aiguilles"><source src="videos/arme_needles.mp4" type="video/mp4"></video>
 <h4>Canons à aiguilles <span class="av">avant</span></h4><p>Rafales rapides à visée automatique. Une aiguille bien placée crève un pneu.</p><p class="infos">portée 135 m · 3 charges · recharge 5 s</p></article>
 <article class="arme"><video muted loop playsinline preload="none" width="1280" height="720" poster="videos/arme_arc.jpg" aria-label="Arc électrique"><source src="videos/arme_arc.mp4" type="video/mp4"></video>
@@ -298,23 +336,17 @@ footer{max-width:1240px;margin:96px auto 0;padding:28px 24px 48px;border-top:1px
 <h4>Lance sonique <span class="av">avant</span></h4><p>Un faisceau droit qui traverse tous les engins alignés, même leur bouclier.</p><p class="infos">portée 120 m · 2 charges · recharge 8 s</p></article>
 <article class="arme"><img loading="lazy" width="1920" height="1080" src="photos/arme_wake.jpg" alt="Mur de sillage">
 <h4>Mur de sillage <span class="ar">arrière</span></h4><p>Un mur de vapeur en travers de la route : il freine, fait glisser et arrête les projectiles.</p><p class="infos">2 charges · recharge 9 s</p></article></div></section></section>
-<section id="course"><h2>Survivre à la course</h2>
-<div class="regles">
-<div><h3>Le bouclier</h3><p>Il encaisse tout tant qu'il n'est pas vide. Il est invisible, sauf là où le coup porte. Restez quelques secondes sans être touché et il se recharge.</p></div>
-<div><h3>Les dégâts</h3><p>Sans bouclier, la carrosserie part en morceaux, les pneus crèvent, le moteur souffre. Un engin détruit réapparaît sur la piste.</p></div>
-<div><h3>Le stand</h3><p>On y fait le plein, puis les trous de la carrosserie se referment sous vos yeux. Autour du stand et de la ligne, les armes sont coupées.</p></div>
-<div><h3>La traînée mortelle</h3><p>Le cadeau le plus rare. Pendant 8 secondes, votre traînée de lumière devient un mur : qui la touche est pulvérisé.</p></div>
-<div><h3>Le turbo</h3><p>Une poussée immédiate, pour doubler ou pour fuir.</p></div>
-<div><h3>Le bouclier total</h3><p>Six secondes pendant lesquelles rien ne vous atteint.</p></div>
-</div>
-<h3 style="margin-top:56px">L'écran de course</h3>
+<section id="reglages"><h2>Écran et réglages</h2>
+<h3 class="titre">L'écran de course</h3>
 <p>En haut à gauche, votre place, vos temps et l'écart avec vos voisins. En haut à droite, la carte. En bas à gauche, vos deux armes et leurs charges. En bas à droite, l'énergie, le blindage, le bouclier et la vitesse.</p>
 <a href="photos/affichage.jpg"><img loading="lazy" width="1920" height="1080" style="width:100%;height:auto;display:block;margin-top:20px" src="photos/affichage.jpg" alt="Écran de course de la Fougeral Rapace dans la ville, avec la place, la carte, les armes et le compteur"></a>
-<h3 style="margin-top:56px">Cinq énergies au choix</h3><ul class="energies"><li style="--c:#ff731a"><b>Essence</b>La référence, sans mauvaise surprise. Peut prendre feu.</li><li style="--c:#8ce640"><b>Bioéthanol</b>8 % de puissance en plus, mais il consomme davantage. Brûle rarement.</li><li style="--c:#4099ff"><b>Électrique</b>Départ brutal, sans boîte de vitesses. Se recharge en levant le pied. Lourd, et craint l'IEM et l'arc.</li><li style="--c:#bfe6ff"><b>Hydrogène</b>La plus grande autonomie et un plein très rapide. Un gros coup peut percer le réservoir.</li><li style="--c:#b38cff"><b>Méthanol</b>Le plus puissant (+15 %), mais il se vide très vite. Sa flamme est invisible.</li></ul>
+<h3 class="titre">Cinq énergies au choix</h3><ul class="energies"><li style="--c:#ff731a"><b>Essence</b>La référence, sans mauvaise surprise. Peut prendre feu.</li><li style="--c:#8ce640"><b>Bioéthanol</b>8 % de puissance en plus, mais il consomme davantage. Brûle rarement.</li><li style="--c:#4099ff"><b>Électrique</b>Départ brutal, sans boîte de vitesses. Se recharge en levant le pied. Lourd, et craint l'IEM et l'arc.</li><li style="--c:#bfe6ff"><b>Hydrogène</b>La plus grande autonomie et un plein très rapide. Un gros coup peut percer le réservoir.</li><li style="--c:#b38cff"><b>Méthanol</b>Le plus puissant (+15 %), mais il se vide très vite. Sa flamme est invisible.</li></ul>
+<h3 class="titre">Régler sa course</h3>
+<ul class="choix"><li><b>Circuits</b>Six, de la métropole à la jungle.</li><li><b>Adversaires</b>De 0 à 23, sur quatre niveaux.</li><li><b>Tours</b>1, 2, 3 ou 5.</li><li><b>À deux</b>En écran partagé.</li><li><b>Cadeaux</b>Avec ou sans.</li><li><b>Aide</b>La trajectoire idéale peut s'afficher sur la route.</li></ul>
 </section>
 <section id="commandes"><h2>Les commandes</h2><div class="table"><table><thead><tr><th scope="col">Action</th><th scope="col">Manette</th><th scope="col">Clavier</th></tr></thead><tbody><tr><th scope=row>Accélérer</th><td>RT</td><td>Z ou ↑</td></tr><tr><th scope=row>Freiner</th><td>LT</td><td>S ou ↓</td></tr><tr><th scope=row>Diriger</th><td>Stick gauche</td><td>Q D ou ← →</td></tr><tr><th scope=row>Frein à main</th><td>A</td><td>Espace</td></tr><tr><th scope=row>Arme avant</th><td>B</td><td>F</td></tr><tr><th scope=row>Arme arrière</th><td>LB</td><td>G</td></tr><tr><th scope=row>Utiliser le cadeau</th><td>X</td><td>E</td></tr><tr><th scope=row>Changer de vue</th><td>Y</td><td>C</td></tr><tr><th scope=row>Se remettre en piste</th><td>Select</td><td>R</td></tr><tr><th scope=row>Pause</th><td>Start</td><td>Échap ou P</td></tr></tbody></table></div></section>
 </main>
-<footer>Turbo GP est en développement : tout peut encore changer. Engins, marques et emblèmes sont inventés. Jeu réalisé avec Godot Engine (licence MIT) et l'aide de Claude (Anthropic). Images, vidéos et textes : tous droits réservés.</footer>
+<footer>Ring Tournament est en développement : tout peut encore changer. Engins, marques et emblèmes sont inventés. Jeu réalisé avec Godot Engine (licence MIT) et l'aide de Claude (Anthropic). Images, vidéos et textes : tous droits réservés.</footer>
 <script>
 // Les extraits ne se chargent et ne tournent que lorsqu'ils sont à l'écran.
 const calme=matchMedia("(prefers-reduced-motion:reduce)").matches,films=document.querySelectorAll("video");
