@@ -2,7 +2,7 @@
 
 **[Ouvrir le guide avec les vidéos](https://harrysonf0rd.github.io/turbo-gp-guide/)**
 
-Ring Tournament est un jeu de course armée en 3D, en cours de développement sur PC : 9 engins, 26 attaques, sept régions.
+Ring Tournament est un jeu de course armée en 3D, en cours de développement sur PC : 9 engins, 26 attaques, sept régions et un anneau de vitesse.
 
 ## Les engins
 
@@ -183,5 +183,6 @@ Un constructeur qui préfère qu'on ne voie pas ses prototypes de trop près.
 - **La montagne, Haute-Cime** (ça grimpe, ça saute, adhérence 72 %) : Des lacets, des galeries, de la neige tassée. La montée vide le réservoir, la descente en rend une partie si vous levez le pied.
 - **Le souterrain, Basalte** (ça accroche dans le noir, adhérence 86 %) : Une grotte au-dessus d'un lac de lave. Le basalte accroche presque comme en ville, sauf là où la cendre s'est déposée.
 - **La jungle, Canopée** (ça secoue, adhérence 74 %) : Terre rouge, racines et mousse : la caisse saute et l'adhérence lâche par à-coups. Une piste étroite entre les arbres, puis une ville derrière sa muraille.
+- **L'anneau de vitesse, Nova-Centrale** (ça ne lève jamais, adhérence 100 %) : Sept kilomètres d'ovale entre les tribunes, virages à gauche relevés de 30 degrés. Les engins y sont réglés pour dépasser 300 km/h. En haut de la pente, la file rouge : plus longue, plus rapide. En bas, la file bleue : plus courte, mais les pneus frottent.
 
 Images, vidéos et textes tirés du jeu. Tous droits réservés.
