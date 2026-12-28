@@ -160,7 +160,7 @@ Un constructeur qui préfère qu'on ne voie pas ses prototypes de trop près.
 
 ## La campagne
 
-1. **La course du ticket** (objectif : gagner, vous ou Kael) : 24 épaves sur une piste de terre pleine de virages, et vous partez dernier. Ni cadeaux, ni armes : rien que la conduite. La trajectoire idéale est dessinée au sol.
+1. **La course du ticket** (objectif : gagner, vous ou Kael) : 24 épaves pour un seul pass, celui qui ouvre les dômes tant qu'on n'est pas éliminé. Une piste de terre pleine de virages, et vous partez dernier. Ni cadeaux, ni armes : rien que la conduite. La trajectoire idéale est dessinée au sol.
 2. **La route du dôme** (le premier arrivé pilotera) : Un trajet à deux, au départ d'un centre commercial abandonné. On y apprend à ramasser les cadeaux et à tirer.
 3. **La course de lancement** (objectif : se faire remarquer) : L'ouverture du tournoi. Votre moteur est bridé, les favoris s'envolent, et la place ne compte pas : il faut plaire aux sponsors, dans les loges.
 4. **Le tournoi** (ville, région, nation, anneau) : Des qualifications à courir dans l'ordre de votre choix pour gagner des jetons, puis les grandes courses, bien plus serrées. La ville, la région et la nation sont jouables.
@@ -170,9 +170,10 @@ Un constructeur qui préfère qu'on ne voie pas ses prototypes de trop près.
 8. **Contrat Helix, à Canopée** (objectif : finir dans les dix) : En Rapace dans la jungle. En plus : protéger des pièges en verre et suivre Maëv Sorrel.
 9. **Quatre parties** (une par joueur, ou une par envie) : Chaque partie garde son pilote, ses courses, son prestige et son garage. On peut en effacer une, après confirmation.
 10. **Votre garage** (presque vide au début) : Une lampe, une bâche et une voiture en ruine. Pneus, moteur, peintures et armes arrivent au fil des courses.
-11. **Le carnet et les archives** (ils se remplissent en jouant) : Un carnet de souvenirs avec ses croquis, et des fiches sur les gens et le monde, complétées à chaque épreuve.
-12. **Les succès** (vingt-cinq, dont six cachés) : Chaque partie garde les siens. Certains demandent de l'adresse, d'autres de tomber dans le bon piège.
-13. **L'arbre de compétences** (24 compétences, quatre branches) : Le prestige gagné s'y dépense : pilotage, armes, défense, mécanique. Certains stades ne s'ouvrent qu'en avançant dans la campagne.
+11. **Votre sacoche** (neuf objets à gagner) : Le pass des dômes, les jetons, une médaille. Et des clés : un contrat réussi vous laisse celle de sa voiture, à prendre au garage pour la suite du tournoi.
+12. **Le carnet et les archives** (ils se remplissent en jouant) : Un carnet de souvenirs avec ses croquis, et des fiches sur les gens et le monde, complétées à chaque épreuve.
+13. **Les succès** (vingt-cinq, dont six cachés) : Chaque partie garde les siens. Certains demandent de l'adresse, d'autres de tomber dans le bon piège.
+14. **L'arbre de compétences** (24 compétences, quatre branches) : Le prestige gagné s'y dépense : pilotage, armes, défense, mécanique. Certains stades ne s'ouvrent qu'en avançant dans la campagne.
 
 ## Les régions
 
